@@ -22,3 +22,11 @@ Needs Xcode 26.1+ and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew i
 - Brands page, help pages (delivery, returns, contact form, privacy, terms), installment calculator
 - Delivery city picker, saved and used at checkout
 - 32 products, 8 categories, filters, sorting, compare up to 3 products
+- Cart with coupon **BOTAN10**, free delivery progress, demo checkout, order tracking
+- Full Kurdish (Sorani) translation, plus English and some Arabic; right-to-left layout; language picker on first launch
+- Light/dark toggle on Home, or System/Light/Dark in Account › Appearance
+- Animated web-style logo and hero: Ken Burns photo, parallax, rotating store perks
+- Haptics, Reduce Motion, Dynamic Type, VoiceOver labels
+- Deep links: `botanmall://product/4`, `category/tvs`, `deals`, `cart`, `checkout`, `search?q=tv`, `order/BM-…`, `wishlist`, `brands`, `info/delivery`
+- Tap the current tab again to go back to its first screen
+- Debug builds: `-open botanmall://product/4` opens a screen, `-homeY 1500` scrolls Home (for screenshots)
