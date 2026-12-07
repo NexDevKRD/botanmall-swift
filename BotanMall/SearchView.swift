@@ -304,3 +304,55 @@ struct SearchView: View {
         }
     }
 }
+
+/// List-style result row: photo, name with the searched words highlighted, rating, price, add.
+struct ProductRow: View {
+    let product: Product
+    var highlight = ""
+
+    var body: some View {
+        NavigationLink(value: Route.product(product.id)) {
+            HStack(alignment: .top, spacing: 14) {
+                ProductPhoto(name: product.image, radius: 16, padding: 8, maxPixel: 260)
+                    .frame(width: 96)
+                    .overlay(alignment: .topLeading) {
+                        if product.discount > 0 {
+                            Text("−\(product.discount)%").font(.caption2.bold()).foregroundStyle(.white)
+                                .padding(.horizontal, 6).padding(.vertical, 3)
+                                .background(Color.deal, in: .capsule).padding(6)
+                        }
+                    }
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(product.brand.uppercased()).font(.caption2.weight(.bold)).foregroundStyle(.secondary)
+                    Text(marked).font(.subheadline).lineLimit(2).multilineTextAlignment(.leading)
+                    Rating(product: product)
+                    Price(product: product)
+                    if product.stock == 0 {
+                        Text("Sold out").font(.caption.bold()).foregroundStyle(.red)
+                    } else if product.price >= Shop.freeDeliveryAt {
+                        Label("Free delivery", systemImage: "shippingbox").font(.caption).foregroundStyle(.green)
+                    }
+                }
+                Spacer(minLength: 40)
+            }
+            .padding(10)
+            .background(Color(uiColor: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .overlay(alignment: .bottomTrailing) { AddButton(product: product).padding(10) }
+        .contextMenu { QuickActions(product: product) } preview: { QuickView(product: product) }
+    }
+
+    private var marked: AttributedString {
+        var text = AttributedString(product.name)
+        text.font = .subheadline.weight(.medium)
+        for word in highlight.split(separator: " ") where word.count >= 2 {
+            if let range = text.range(of: String(word), options: [.caseInsensitive, .diacriticInsensitive]) {
+                text[range].font = .subheadline.weight(.heavy)
+                text[range].foregroundColor = .brand
+            }
+        }
+        return text
+    }
+}
