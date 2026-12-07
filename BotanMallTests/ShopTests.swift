@@ -48,3 +48,22 @@ struct ShopTests {
         #expect(Store(defaults: defaults).city == "Duhok")
     }
 }
+
+@MainActor
+struct DeepLinkTests {
+    @Test func parsesKnownLinks() {
+        #expect(DeepLink(URL(string: "botanmall://product/4")!) == .product(4))
+        #expect(DeepLink(URL(string: "botanmall://category/tvs")!)?.tab == .categories)
+        #expect(DeepLink(URL(string: "botanmall://search?q=tv")!) == .search("tv"))
+        #expect(DeepLink(URL(string: "botanmall://order/BM-1")!)?.routes == [.orders, .order("BM-1")])
+        #expect(DeepLink(URL(string: "botanmall://info/delivery")!)?.routes == [.info(.delivery)])
+        #expect(DeepLink(URL(string: "botanmall://brands")!)?.tab == .categories)
+    }
+
+    @Test func rejectsUnknownLinks() {
+        #expect(DeepLink(URL(string: "botanmall://product/999")!) == nil)
+        #expect(DeepLink(URL(string: "https://product/4")!) == nil)
+        #expect(DeepLink(URL(string: "botanmall://nope")!) == nil)
+        #expect(DeepLink(URL(string: "botanmall://info/secret")!) == nil)
+    }
+}
