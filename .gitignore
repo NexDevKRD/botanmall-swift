@@ -1,0 +1,5 @@
+build/
+BotanMall.xcodeproj/
+xcuserdata/
+*.xcuserstate
+.DS_Store
