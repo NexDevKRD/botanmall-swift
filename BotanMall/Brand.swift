@@ -101,3 +101,22 @@ enum Appearance: String, Codable, CaseIterable, Identifiable {
     var symbol: String { ["system": "circle.lefthalf.filled", "light": "sun.max.fill", "dark": "moon.fill"][rawValue]! }
     var scheme: ColorScheme? { self == .light ? .light : self == .dark ? .dark : nil }
 }
+
+/// One tap flips between light and dark (from "System" it flips away from what is showing now).
+struct ThemeToggle: View {
+    @Environment(Store.self) private var store
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        let dark = scheme == .dark
+        Button {
+            withAnimation(.easeInOut(duration: 0.35)) { store.appearance = dark ? .light : .dark }
+        } label: {
+            Image(systemName: dark ? "sun.max.fill" : "moon.fill")
+                .contentTransition(.symbolEffect(.replace.downUp))
+                .foregroundStyle(dark ? Color.sun : Color.brand)
+        }
+        .sensoryFeedback(.selection, trigger: dark)
+        .accessibilityLabel(dark ? "Switch to light mode" : "Switch to dark mode")
+    }
+}
