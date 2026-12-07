@@ -31,8 +31,19 @@ targets:
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+  BotanMallTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [BotanMallTests]
+    dependencies:
+      - target: BotanMall
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.botanmall.tests
 schemes:
   BotanMall:
     build:
       targets:
         BotanMall: all
+    test:
+      targets: [BotanMallTests]
