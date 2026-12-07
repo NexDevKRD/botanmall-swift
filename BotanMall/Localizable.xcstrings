@@ -105,13 +105,37 @@
       }
     },
     "0.8 liters": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0.8 لیتر"
+          }
+        }
+      }
     },
     "1 liter": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 لیتر"
+          }
+        }
+      }
     },
     "1 year": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 ساڵ"
+          }
+        }
+      }
     },
     "1-year warranty": {
       "localizations": {
@@ -124,13 +148,37 @@
       }
     },
     "1.7 liters": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1.7 لیتر"
+          }
+        }
+      }
     },
     "4.1 liters": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4.1 لیتر"
+          }
+        }
+      }
     },
     "7-day returns": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕاندنەوەی 7 ڕۆژە"
+          }
+        }
+      }
     },
     "7-day returns on unused items": {
       "localizations": {
@@ -143,13 +191,37 @@
       }
     },
     "7-day returns, 1-year warranty": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕاندنەوەی 7 ڕۆژە، گەرەنتی 1 ساڵ"
+          }
+        }
+      }
     },
     "7.3 liters": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7.3 لیتر"
+          }
+        }
+      }
     },
     "A brilliant camera system, a smooth ProMotion display, and performance that keeps up with your everyday.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیستەمێکی کامێرای نایاب، شاشەی نەرمی ProMotion و توانایەک کە لەگەڵ ژیانی ڕۆژانەت دەڕوات."
+          }
+        }
+      }
     },
     "A first coffee. A favorite movie. A home that feels just right. Botan Mall brings the things you need and the things you love together in one place.": {
       "localizations": {
@@ -162,10 +234,26 @@
       }
     },
     "A fresh look in no time. Give everyday outfits a quick refresh without setting up an ironing board.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕووخسارێکی تازە لە ماوەیەکی کەمدا. جلە ڕۆژانەکانت بەخێرایی تازە بکەرەوە بەبێ مێزی ئوتوو."
+          }
+        }
+      }
     },
     "A fresh start for every room. Lightweight, cordless cleaning that makes quick everyday tidy-ups feel effortless.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەستپێکێکی تازە بۆ هەموو ژوورێک. پاککردنەوەی سووک و بێ وایەر کە ڕێکخستنی ڕۆژانە ئاسان دەکات."
+          }
+        }
+      }
     },
     "A good conversation starts here.": {
       "localizations": {
@@ -198,13 +286,37 @@
       }
     },
     "A little help goes a long way.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یارمەتییەکی بچووک کاریگەری گەورەی هەیە."
+          }
+        }
+      }
     },
     "A little less waiting around. Keep your daily devices powered with a compact dual-port charger.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چاوەڕوانی کەمتر. ئامێرە ڕۆژانەکانت بە شەحنکەرێکی بچووکی دوو دەرچە پڕ بکەرەوە."
+          }
+        }
+      }
     },
     "A little more about Botan.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمێک زیاتر دەربارەی بۆتان."
+          }
+        }
+      }
     },
     "A little more for your everyday.": {
       "localizations": {
@@ -227,7 +339,15 @@
       }
     },
     "A little motivation on your wrist. Stay connected and make room for a healthier everyday.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هاندەرێکی بچووک لەسەر مەچەکت. پەیوەست بمێنەرەوە و ژیانێکی تەندروستتر بژی."
+          }
+        }
+      }
     },
     "A little now. A little later.": {
       "localizations": {
@@ -240,19 +360,59 @@
       }
     },
     "A little something to look forward to": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شتێکی بچووک بۆ چاوەڕوانی"
+          }
+        }
+      }
     },
     "A more comfortable home, all year round. Efficient cooling and heating with easy everyday controls.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماڵێکی ئاسوودەتر بە درێژایی ساڵ. فێنککردنەوە و گەرمکردنەوەی کارا لەگەڵ کۆنترۆڵی ئاسان."
+          }
+        }
+      }
     },
     "A new home for your favorite worlds. Gaming-ready performance with a full-size display and responsive controls.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماڵێکی نوێ بۆ جیهانە دڵخوازەکانت. توانای یاری لەگەڵ شاشەی گەورە و کۆنترۆڵی خێرا."
+          }
+        }
+      }
     },
     "A proper coffee moment, right at home. From your morning espresso to an afternoon latte, just choose your favorite capsule.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چێژی قاوەیەکی ڕاستەقینە لە ماڵەوە. لە ئێسپرێسۆی بەیانییەوە تا لاتەی ئێوارە، تەنها کەپسوولی دڵخوازت هەڵبژێرە."
+          }
+        }
+      }
     },
     "About Botan Mall": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەربارەی بۆتان مۆڵ"
+          }
+        }
+      }
     },
     "About this product": {
       "localizations": {
@@ -275,7 +435,15 @@
       }
     },
     "Active": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چالاک"
+          }
+        }
+      }
     },
     "Add %@ more for free delivery": {
       "localizations": {
@@ -348,7 +516,15 @@
       }
     },
     "All": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەموو"
+          }
+        }
+      }
     },
     "All brands": {
       "localizations": {
@@ -361,7 +537,15 @@
       }
     },
     "All products": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەموو بەرهەمەکان"
+          }
+        }
+      }
     },
     "Amount": {
       "localizations": {
@@ -374,13 +558,37 @@
       }
     },
     "An easier start to your day. Choose your heat setting, style your way, and finish with a cool shot.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەستپێکێکی ئاسانتر بۆ ڕۆژەکەت. پلەی گەرمی هەڵبژێرە، بە شێوەی خۆت ڕێکی بخە و بە بای سارد تەواوی بکە."
+          }
+        }
+      }
     },
     "Any budget": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەر بودجەیەک"
+          }
+        }
+      }
     },
     "App control": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنترۆڵ بە ئەپ"
+          }
+        }
+      }
     },
     "Appearance": {
       "localizations": {
@@ -403,10 +611,26 @@
       }
     },
     "Assistant": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یاریدەدەر"
+          }
+        }
+      }
     },
     "Auto shut-off": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کوژانەوەی خۆکار"
+          }
+        }
+      }
     },
     "BOTAN10 applied. Nice find.": {
       "localizations": {
@@ -419,28 +643,92 @@
       }
     },
     "Baghdad": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەغدا"
+          }
+        }
+      }
     },
     "Basra": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەسرە"
+          }
+        }
+      }
     },
     "Beautiful from the outside. Thoughtful on the inside. Keep the whole family’s favorites organized and fresh.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە دەرەوە جوان، لە ناوەوە ورد. دڵخوازەکانی هەموو خێزان ڕێکخراو و تازە بهێڵەرەوە."
+          }
+        }
+      }
     },
     "Bestseller": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زۆرترین فرۆشراو"
+          }
+        }
+      }
     },
     "Big meals, little effort. The spacious family-size basket gives your favorite recipes room to get deliciously crispy.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژەمی گەورە، ماندووبوونی کەم. سەبەتەی گەورەی خێزانی جێگە بۆ خواردنە دڵخوازەکانت دەکاتەوە تا بە خۆشی سوور ببنەوە."
+          }
+        }
+      }
     },
     "Big screen, big sound, best seat at home.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشەی گەورە، دەنگی بەهێز، باشترین شوێن لە ماڵەوە."
+          }
+        }
+      }
     },
     "Black": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕەش"
+          }
+        }
+      }
     },
     "Blue / white": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شین / سپی"
+          }
+        }
+      }
     },
     "Botan Mall": {
       "localizations": {
@@ -473,7 +761,15 @@
       }
     },
     "Brand": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "براند"
+          }
+        }
+      }
     },
     "Brands": {
       "localizations": {
@@ -486,16 +782,48 @@
       }
     },
     "Bring a little more cinema home with a crisp picture, elegant design, and easy access to your entertainment.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سینەما بهێنە ماڵەوە لەگەڵ وێنەی ڕوون، دیزاینی جوان و دەستگەیشتنی ئاسان بە کات بەسەربردن."
+          }
+        }
+      }
     },
     "Bring the big night home.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شەوێکی تایبەت بهێنە ماڵەوە."
+          }
+        }
+      }
     },
     "Browse": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕان بەناو بەشەکاندا"
+          }
+        }
+      }
     },
     "Budget": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بودجە"
+          }
+        }
+      }
     },
     "Buy it again": {
       "localizations": {
@@ -518,10 +846,26 @@
       }
     },
     "Can I return a product?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەتوانم بەرهەمێک بگەڕێنمەوە؟"
+          }
+        }
+      }
     },
     "Capacity": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قەبارە"
+          }
+        }
+      }
     },
     "Cash": {
       "localizations": {
@@ -534,10 +878,26 @@
       }
     },
     "Cash on collection": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کاش لە کاتی وەرگرتن"
+          }
+        }
+      }
     },
     "Cash on delivery": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کاش لە کاتی گەیاندن"
+          }
+        }
+      }
     },
     "Categories": {
       "localizations": {
@@ -550,7 +910,15 @@
       }
     },
     "Ceramic": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیرامیک"
+          }
+        }
+      }
     },
     "Check the reference on your confirmation, like BM-XXXXXXX.": {
       "localizations": {
@@ -573,7 +941,15 @@
       }
     },
     "Checkout creates a demo record on this device only. It does not charge money, reserve stock or request shipment.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پارەدان تەنها تۆمارێکی نموونەیی لەسەر ئەم ئامێرە دروست دەکات. پارە وەرناگرێت، کاڵا ناگرێتەوە و داوای ناردن ناکات."
+          }
+        }
+      }
     },
     "Choose a valid product and quantity.": {
       "localizations": {
@@ -606,7 +982,15 @@
       }
     },
     "Clean black glass": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شووشەی ڕەشی پاک"
+          }
+        }
+      }
     },
     "Clear": {
       "localizations": {
@@ -639,22 +1023,70 @@
       }
     },
     "Coanda airflow": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕەوتی بای Coanda"
+          }
+        }
+      }
     },
     "Coffee favorite": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دڵخوازی قاوە"
+          }
+        }
+      }
     },
     "Coffee, kettle and blender for a slow start.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قاوە، کتری و بلێندەر بۆ بەیانییەکی هێمن."
+          }
+        }
+      }
     },
     "Color": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕەنگ"
+          }
+        }
+      }
     },
     "Color that brings stories to life. Settle in for your favorite shows, beautifully presented on a big screen.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕەنگێک کە چیرۆکەکان زیندوو دەکاتەوە. دابنیشە بۆ بەرنامە دڵخوازەکانت لەسەر شاشەیەکی گەورە."
+          }
+        }
+      }
     },
     "Come home to a cleaner floor. A helping hand for everyday dust and the corners you would rather skip.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بگەڕێوە بۆ ماڵێکی پاکتر. یاریدەدەرێک بۆ تۆزی ڕۆژانە و ئەو گۆشانەی ناتەوێت پاکیان بکەیتەوە."
+          }
+        }
+      }
     },
     "Compare": {
       "localizations": {
@@ -677,19 +1109,59 @@
       }
     },
     "Complete looks, one tap away.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆمەڵەی تەواو، بە یەک دەستلێدان."
+          }
+        }
+      }
     },
     "Compressor": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆمپرێسەر"
+          }
+        }
+      }
     },
     "Connectivity": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پەیوەندی"
+          }
+        }
+      }
     },
     "Connector": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەرچە"
+          }
+        }
+      }
     },
     "Console, controller and headset in one go.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنسۆڵ، کۆنترۆڵ و هێدسێت بە یەکجار."
+          }
+        }
+      }
     },
     "Contact form preview complete. No message was sent.": {
       "localizations": {
@@ -712,25 +1184,81 @@
       }
     },
     "Control": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنترۆڵ"
+          }
+        }
+      }
     },
     "Controllers": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنترۆڵەکان"
+          }
+        }
+      }
     },
     "Controls": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنترۆڵەکان"
+          }
+        }
+      }
     },
     "Cool shot": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بای سارد"
+          }
+        }
+      }
     },
     "Cooling": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فێنککردنەوە"
+          }
+        }
+      }
     },
     "Cooling & heating": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فێنک و گەرمکردنەوە"
+          }
+        }
+      }
     },
     "Cooling / heating": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فێنک / گەرمکردنەوە"
+          }
+        }
+      }
     },
     "Coupon BOTAN10": {
       "localizations": {
@@ -753,16 +1281,48 @@
       }
     },
     "Crispy favorites, less effort. Make everyday meals a little lighter with fast, even hot-air cooking.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خواردنی سوورکراوەی دڵخواز بە ماندووبوونی کەمتر. ژەمە ڕۆژانەکان سووکتر بکە بە لێنانی خێرا بە بای گەرم."
+          }
+        }
+      }
     },
     "Dark": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریک"
+          }
+        }
+      }
     },
     "Delete the app or use Account › Reset demo data to remove everything.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەپەکە بسڕەوە یان هەژمار › سڕینەوەی داتای نموونەیی بەکاربهێنە بۆ لابردنی هەموو شتێک."
+          }
+        }
+      }
     },
     "Delivered": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەیەندرا"
+          }
+        }
+      }
     },
     "Delivering to %@": {
       "localizations": {
@@ -795,7 +1355,15 @@
       }
     },
     "Delivery & collection": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەیاندن و وەرگرتن"
+          }
+        }
+      }
     },
     "Delivery city": {
       "localizations": {
@@ -818,7 +1386,15 @@
       }
     },
     "Delivery question": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پرسیاری گەیاندن"
+          }
+        }
+      }
     },
     "Demo checkout. Use sample details: no real order, payment or delivery is created.": {
       "localizations": {
@@ -841,7 +1417,15 @@
       }
     },
     "Detachable Joy-Con": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joy-Con ی جیاکراوە"
+          }
+        }
+      }
     },
     "Details": {
       "localizations": {
@@ -864,7 +1448,15 @@
       }
     },
     "Digital": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیجیتاڵ"
+          }
+        }
+      }
     },
     "Discover trusted brands for all the things you love to do.": {
       "localizations": {
@@ -877,7 +1469,15 @@
       }
     },
     "Display": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشە"
+          }
+        }
+      }
     },
     "Done": {
       "localizations": {
@@ -890,10 +1490,26 @@
       }
     },
     "Duhok": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دهۆک"
+          }
+        }
+      }
     },
     "Electronics and home essentials, delivered across Iraq.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەلیکترۆنیات و پێداویستییەکانی ماڵ، گەیاندن بۆ هەموو عێراق."
+          }
+        }
+      }
     },
     "Email (optional)": {
       "localizations": {
@@ -926,16 +1542,48 @@
       }
     },
     "Energy saver": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاشەکەوتی وزە"
+          }
+        }
+      }
     },
     "Erbil": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەولێر"
+          }
+        }
+      }
     },
     "Everyday essential": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پێداویستی ڕۆژانە"
+          }
+        }
+      }
     },
     "Everything": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەموو شتێک"
+          }
+        }
+      }
     },
     "Explore how a purchase could be split into monthly payments.": {
       "localizations": {
@@ -948,16 +1596,48 @@
       }
     },
     "Explore the store": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕان لە فرۆشگا"
+          }
+        }
+      }
     },
     "FIB, Qi, ZainCash, cash": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FIB، Qi، زەین کاش، کاش"
+          }
+        }
+      }
     },
     "Family favorite": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دڵخوازی خێزان"
+          }
+        }
+      }
     },
     "Featured": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیارکراو"
+          }
+        }
+      }
     },
     "Filters": {
       "localizations": {
@@ -970,7 +1650,15 @@
       }
     },
     "Filtration": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاڵاوتن"
+          }
+        }
+      }
     },
     "Find something you love and it will wait for you here.": {
       "localizations": {
@@ -1003,13 +1691,37 @@
       }
     },
     "For work that goes further. A gorgeous display, powerful performance, and a design you can take anywhere.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بۆ کارێک کە دوورتر دەڕوات. شاشەیەکی نایاب، توانای بەهێز و دیزاینێک کە بۆ هەر شوێنێک دەیبەیت."
+          }
+        }
+      }
     },
     "For you": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بۆ تۆ"
+          }
+        }
+      }
     },
     "Free": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بێبەرامبەر"
+          }
+        }
+      }
     },
     "Free delivery": {
       "localizations": {
@@ -1022,7 +1734,15 @@
       }
     },
     "Free delivery on orders over 100,000 IQD": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەیاندنی بێبەرامبەر بۆ داواکاری سەروو 100,000 دینار"
+          }
+        }
+      }
     },
     "Free delivery to %@": {
       "localizations": {
@@ -1045,16 +1765,48 @@
       }
     },
     "Freshen your home with the power of steam. A versatile cleaning companion for sealed floors and hard surfaces.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماڵەکەت بە هێزی هەڵم تازە بکەرەوە. هاوڕێیەکی پاککردنەوە بۆ زەوی و ڕووە ڕەقەکان."
+          }
+        }
+      }
     },
     "From a quiet evening in to play on the go. Discover new worlds with a versatile console made for shared adventures.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە ئێوارەیەکی هێمنەوە تا یاری لە ڕێگادا. جیهانی نوێ بدۆزەرەوە لەگەڵ کۆنسۆڵێک بۆ سەرگوزشتەی هاوبەش."
+          }
+        }
+      }
     },
     "From our mall to your door.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە مۆڵەکەمانەوە بۆ بەردەم دەرگاکەت."
+          }
+        }
+      }
     },
     "From smoothies to sauces, make more of your fresh ingredients with a simple everyday blender.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە سمووتییەوە تا سۆس، بە بلێندەرێکی سادە سوود لە پێکهاتە تازەکانت وەربگرە."
+          }
+        }
+      }
     },
     "Full name": {
       "localizations": {
@@ -1067,13 +1819,37 @@
       }
     },
     "Gamer favorite": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دڵخوازی یاریزانان"
+          }
+        }
+      }
     },
     "Gaming": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یاری"
+          }
+        }
+      }
     },
     "Get in touch": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پەیوەندیمان پێوە بکە"
+          }
+        }
+      }
     },
     "Getting it to you": {
       "localizations": {
@@ -1086,7 +1862,15 @@
       }
     },
     "Gold": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زێڕین"
+          }
+        }
+      }
     },
     "Good brands, good company. Familiar names, thoughtfully chosen.": {
       "localizations": {
@@ -1099,34 +1883,114 @@
       }
     },
     "Good finds. Even better prices.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەرهەمی باش. نرخی باشتر."
+          }
+        }
+      }
     },
     "Graphics": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گرافیک"
+          }
+        }
+      }
     },
     "Graphite": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گرافیتی"
+          }
+        }
+      }
     },
     "Great sound that goes everywhere. A pocket-friendly pair of wireless earbuds for calls, music, and moments to yourself.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەنگێکی نایاب بۆ هەموو شوێنێک. گوێگرێکی بێ وایەری بچووک بۆ پەیوەندی، مۆسیقا و کاتەکانی خۆت."
+          }
+        }
+      }
     },
     "Great value": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نرخی گونجاو"
+          }
+        }
+      }
     },
     "Handheld": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەستی"
+          }
+        }
+      }
     },
     "Handpicked for everyday life.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بە وردی هەڵبژێردراو بۆ ژیانی ڕۆژانە."
+          }
+        }
+      }
     },
     "Heat control": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆنترۆڵی گەرمی"
+          }
+        }
+      }
     },
     "Heat settings": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پلەکانی گەرمی"
+          }
+        }
+      }
     },
     "Help": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یارمەتی"
+          }
+        }
+      }
     },
     "Help & support": {
       "localizations": {
@@ -1149,13 +2013,37 @@
       }
     },
     "Home appliances": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەلوپەلی ماڵ"
+          }
+        }
+      }
     },
     "Home upgrades": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوێکردنەوەی ماڵ"
+          }
+        }
+      }
     },
     "Hot deal": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داشکاندنی گەرم"
+          }
+        }
+      }
     },
     "Hot deals": {
       "localizations": {
@@ -1168,10 +2056,26 @@
       }
     },
     "How can I pay?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چۆن پارە بدەم؟"
+          }
+        }
+      }
     },
     "How do I track an order?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چۆن بەدواداچوون بۆ داواکارییەک بکەم؟"
+          }
+        }
+      }
     },
     "How you’d like to pay": {
       "localizations": {
@@ -1194,7 +2098,15 @@
       }
     },
     "In bag": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە سەبەتە"
+          }
+        }
+      }
     },
     "In progress": {
       "localizations": {
@@ -1207,7 +2119,15 @@
       }
     },
     "In stock": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەردەستە"
+          }
+        }
+      }
     },
     "In stock only": {
       "localizations": {
@@ -1250,13 +2170,37 @@
       }
     },
     "Intelligent": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زیرەک"
+          }
+        }
+      }
     },
     "Inverter": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئینڤێرتەر"
+          }
+        }
+      }
     },
     "Is this a live store?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەمە فرۆشگایەکی ڕاستەقینەیە؟"
+          }
+        }
+      }
     },
     "Items": {
       "localizations": {
@@ -1279,13 +2223,37 @@
       }
     },
     "Kirkuk": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەرکووک"
+          }
+        }
+      }
     },
     "Kitchen & coffee": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چێشتخانە و قاوە"
+          }
+        }
+      }
     },
     "Kitchen heroes": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاڵەوانانی چێشتخانە"
+          }
+        }
+      }
     },
     "Language": {
       "localizations": {
@@ -1298,25 +2266,81 @@
       }
     },
     "Laptops & computing": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لاپتۆپ و کۆمپیوتەر"
+          }
+        }
+      }
     },
     "Layout": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شێوە"
+          }
+        }
+      }
     },
     "Let’s talk about your everyday.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "با دەربارەی ژیانی ڕۆژانەت قسە بکەین."
+          }
+        }
+      }
     },
     "Level up": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچۆ ئاستی دواتر"
+          }
+        }
+      }
     },
     "Light": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕووناک"
+          }
+        }
+      }
     },
     "Lighting": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕووناکی"
+          }
+        }
+      }
     },
     "Looking for": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەدوای"
+          }
+        }
+      }
     },
     "Made for your everyday. Useful finds for real homes.": {
       "localizations": {
@@ -1329,22 +2353,70 @@
       }
     },
     "Make every keypress count. A compact gaming keyboard with satisfying switches and customizable lighting.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەموو دوگمەیەک گرنگە. کیبۆردێکی یاری بچووک لەگەڵ سویچی خۆش و ڕووناکی ڕێکخراو."
+          }
+        }
+      }
     },
     "Make movie night the best night. Enjoy a beautifully detailed 4K picture and all your favorite streaming apps.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شەوی فیلم بکە بە باشترین شەو. چێژ لە وێنەی 4K و هەموو ئەپە دڵخوازەکانی پەخش وەربگرە."
+          }
+        }
+      }
     },
     "Make room for your next level.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جێگە بۆ ئاستی داهاتووت بکەرەوە."
+          }
+        }
+      }
     },
     "Material": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماددە"
+          }
+        }
+      }
     },
     "Mechanical": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "میکانیکی"
+          }
+        }
+      }
     },
     "Memory": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیرگە"
+          }
+        }
+      }
     },
     "Method": {
       "localizations": {
@@ -1357,10 +2429,26 @@
       }
     },
     "Mobiles & tablets": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مۆبایل و تابلێت"
+          }
+        }
+      }
     },
     "Modes": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دۆخەکان"
+          }
+        }
+      }
     },
     "Months": {
       "localizations": {
@@ -1373,13 +2461,37 @@
       }
     },
     "More power for wherever life takes you. A compact backup battery that slips easily into your bag.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وزەی زیاتر بۆ هەر شوێنێک ژیان دەتبات. پاوەربانکێکی بچووک کە بە ئاسانی دەچێتە جانتاکەتەوە."
+          }
+        }
+      }
     },
     "Mosul": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موسڵ"
+          }
+        }
+      }
     },
     "Movie night in": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شەوی فیلم لە ماڵەوە"
+          }
+        }
+      }
     },
     "My cart": {
       "localizations": {
@@ -1392,19 +2504,59 @@
       }
     },
     "Navy": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شینی تۆخ"
+          }
+        }
+      }
     },
     "Neon red / black": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سووری نیۆن / ڕەش"
+          }
+        }
+      }
     },
     "New arrival": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تازە گەیشتوو"
+          }
+        }
+      }
     },
     "Newest": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوێترین"
+          }
+        }
+      }
     },
     "Nickel / copper": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیکڵ / مس"
+          }
+        }
+      }
     },
     "No orders yet": {
       "localizations": {
@@ -1417,7 +2569,15 @@
       }
     },
     "Noise cancellation": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لابردنی دەنگەدەنگ"
+          }
+        }
+      }
     },
     "Nothing here yet": {
       "localizations": {
@@ -1450,13 +2610,37 @@
       }
     },
     "On every product": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لەسەر هەموو بەرهەمێک"
+          }
+        }
+      }
     },
     "On orders over 100,000 IQD": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بۆ داواکاری سەروو 100,000 دینار"
+          }
+        }
+      }
     },
     "On sale": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داشکاندن"
+          }
+        }
+      }
     },
     "On sale (20% off or more)": {
       "localizations": {
@@ -1469,7 +2653,15 @@
       }
     },
     "On the way": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە ڕێگادایە"
+          }
+        }
+      }
     },
     "Only %lld %@ available.": {
       "localizations": {
@@ -1492,7 +2684,15 @@
       }
     },
     "Optical": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئۆپتیکی"
+          }
+        }
+      }
     },
     "Or pick it up in store, free": {
       "localizations": {
@@ -1505,7 +2705,15 @@
       }
     },
     "Order placed": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داواکاری نێردرا"
+          }
+        }
+      }
     },
     "Order reference": {
       "localizations": {
@@ -1528,16 +2736,48 @@
       }
     },
     "Orders": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داواکارییەکان"
+          }
+        }
+      }
     },
     "Our brands": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "براندەکانمان"
+          }
+        }
+      }
     },
     "Output": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەرچوون"
+          }
+        }
+      }
     },
     "Packed with care": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بە وریاییەوە پێچرایەوە"
+          }
+        }
+      }
     },
     "Pay how you like": {
       "localizations": {
@@ -1570,13 +2810,37 @@
       }
     },
     "Pay with FIB, NassPay, FastPay, Qi Card, ZainCash, or cash on delivery or collection. In this preview no payment is taken.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بە FIB، NassPay، FastPay، Qi Card، ZainCash یان کاش لە کاتی گەیاندن یان وەرگرتن پارە بدە. لەم پێشبینینەدا هیچ پارەیەک وەرناگیرێت."
+          }
+        }
+      }
     },
     "Pay with FIB, Qi, ZainCash or cash": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پارەدان بە FIB، Qi، زەین کاش یان کاش"
+          }
+        }
+      }
     },
     "Pay your way": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بە شێوەی خۆت پارە بدە"
+          }
+        }
+      }
     },
     "Payment": {
       "localizations": {
@@ -1589,7 +2853,15 @@
       }
     },
     "Personal care": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چاودێری کەسی"
+          }
+        }
+      }
     },
     "Phone number (0750 000 0000)": {
       "localizations": {
@@ -1602,16 +2874,48 @@
       }
     },
     "Pick up in store for free": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بێبەرامبەر لە فرۆشگا وەریبگرە"
+          }
+        }
+      }
     },
     "Pick up where you left off": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لەو شوێنەوە بەردەوام بە کە وەستایت"
+          }
+        }
+      }
     },
     "Pickup": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وەرگرتن"
+          }
+        }
+      }
     },
     "Place a demo order from checkout, then open Track order with the reference on the confirmation screen.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە پارەدانەوە داواکارییەکی نموونەیی بنێرە، پاشان بەدواداچوونی داواکاری بکەرەوە بە ژمارەی سەر پەڕەی پشتڕاستکردنەوە."
+          }
+        }
+      }
     },
     "Place demo order · %@": {
       "localizations": {
@@ -1634,13 +2938,37 @@
       }
     },
     "Please add your name and a valid phone number.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تکایە ناو و ژمارەی مۆبایلێکی دروست بنووسە."
+          }
+        }
+      }
     },
     "Please add your name, a valid phone number and a delivery address.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تکایە ناو، ژمارەی مۆبایلێکی دروست و ناونیشانی گەیاندن بنووسە."
+          }
+        }
+      }
     },
     "Popular": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەناوبانگ"
+          }
+        }
+      }
     },
     "Popular right now": {
       "localizations": {
@@ -1653,16 +2981,48 @@
       }
     },
     "Popular searches": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕانە بەناوبانگەکان"
+          }
+        }
+      }
     },
     "Ports": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەرچەکان"
+          }
+        }
+      }
     },
     "Power": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توانا"
+          }
+        }
+      }
     },
     "Precision you can feel. Lightweight, comfortable control for your everyday play.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وردییەک هەستی پێ دەکەیت. کۆنترۆڵی سووک و ئاسوودە بۆ یاری ڕۆژانەت."
+          }
+        }
+      }
     },
     "Preferences": {
       "localizations": {
@@ -1675,10 +3035,26 @@
       }
     },
     "Premium pick": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەڵبژاردەی نایاب"
+          }
+        }
+      }
     },
     "Pressure": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پەستان"
+          }
+        }
+      }
     },
     "Preview form. Your message won’t be sent.": {
       "localizations": {
@@ -1721,19 +3097,59 @@
       }
     },
     "Price: high to low": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نرخ: بەرز بۆ نزم"
+          }
+        }
+      }
     },
     "Price: low to high": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نرخ: نزم بۆ بەرز"
+          }
+        }
+      }
     },
     "Privacy": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تایبەتمەندی"
+          }
+        }
+      }
     },
     "Processor": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پرۆسێسەر"
+          }
+        }
+      }
     },
     "Product advice": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕاوێژی بەرهەم"
+          }
+        }
+      }
     },
     "Product not found": {
       "localizations": {
@@ -1746,7 +3162,15 @@
       }
     },
     "Product photography and brand marks remain the property of their owners.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وێنەی بەرهەمەکان و نیشانەی براندەکان موڵکی خاوەنەکانیانن."
+          }
+        }
+      }
     },
     "Purchase amount (IQD)": {
       "localizations": {
@@ -1769,19 +3193,59 @@
       }
     },
     "Rating": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەڵسەنگاندن"
+          }
+        }
+      }
     },
     "Ready for the next thing. A comfortable full-size laptop for busy workdays, study sessions, and everything between.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئامادە بۆ هەنگاوی داهاتوو. لاپتۆپێکی ئاسوودە بۆ ڕۆژانی کار، خوێندن و هەموو شتێکی نێوانیان."
+          }
+        }
+      }
     },
     "Recent": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوایین گەڕانەکان"
+          }
+        }
+      }
     },
     "Recent searches": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوایین گەڕانەکان"
+          }
+        }
+      }
     },
     "Recently viewed": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەمدواییانە بینراو"
+          }
+        }
+      }
     },
     "Reference": {
       "localizations": {
@@ -1864,16 +3328,48 @@
       }
     },
     "Returns & warranty": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕاندنەوە و گەرەنتی"
+          }
+        }
+      }
     },
     "Robot vacuum": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گسکی ڕۆبۆت"
+          }
+        }
+      }
     },
     "Room-filling sound in a beautifully compact speaker. Put your music, timers, and smart home controls within easy reach.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەنگێک کە ژوورەکە پڕ دەکات لە بڵندگۆیەکی بچووکی جواندا. مۆسیقا، کاتژمێر و کۆنترۆڵی ماڵی زیرەک لە نزیکی خۆت دابنێ."
+          }
+        }
+      }
     },
     "Rotary dial": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوگمەی خولاوە"
+          }
+        }
+      }
     },
     "Sample 0% plan for this preview. Real terms depend on the provider.": {
       "localizations": {
@@ -1916,7 +3412,15 @@
       }
     },
     "Saved": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاشەکەوتکراو"
+          }
+        }
+      }
     },
     "Search": {
       "localizations": {
@@ -1939,7 +3443,15 @@
       }
     },
     "Seasonal favorite": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دڵخوازی وەرز"
+          }
+        }
+      }
     },
     "See all": {
       "localizations": {
@@ -1952,16 +3464,48 @@
       }
     },
     "See deals": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داشکاندنەکان ببینە"
+          }
+        }
+      }
     },
     "Sensor": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەستەوەر"
+          }
+        }
+      }
     },
     "Set the perfect temperature and settle in. Quiet, dependable comfort for your favorite room.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پلەی گەرمی گونجاو دابنێ و پشوو بدە. ئاسوودەیی بێدەنگ و متمانەپێکراو بۆ ژوورە دڵخوازەکەت."
+          }
+        }
+      }
     },
     "Shop by category": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەپێی بەش بکڕە"
+          }
+        }
+      }
     },
     "Shop now": {
       "localizations": {
@@ -1974,10 +3518,26 @@
       }
     },
     "Shop the setup": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆمەڵەکە بکڕە"
+          }
+        }
+      }
     },
     "Shop with a little peace of mind.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بە ئاسوودەیی بازاڕ بکە."
+          }
+        }
+      }
     },
     "Shopping": {
       "localizations": {
@@ -1990,7 +3550,15 @@
       }
     },
     "Shopping help": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یارمەتی بازاڕکردن"
+          }
+        }
+      }
     },
     "Show": {
       "localizations": {
@@ -2023,22 +3591,70 @@
       }
     },
     "Silver": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زیوی"
+          }
+        }
+      }
     },
     "Simply effortless listening. Pop them in, connect, and bring your favorite soundtrack along.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گوێگرتنی ئاسان. بیانخە گوێتەوە، پەیوەستیان بکە و مۆسیقای دڵخوازت لەگەڵ خۆت ببە."
+          }
+        }
+      }
     },
     "Small but mighty": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچووک بەڵام بەهێز"
+          }
+        }
+      }
     },
     "Smart living": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژیانی زیرەک"
+          }
+        }
+      }
     },
     "Smart platform": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پلاتفۆرمی زیرەک"
+          }
+        }
+      }
     },
     "Smooth out the everyday. Powerful steam and an easy-glide soleplate make light work of the laundry pile.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژیانی ڕۆژانە ڕێک بکە. هەڵمی بەهێز و بنکەی لووس ئوتووکردنی جلەکان ئاسان دەکەن."
+          }
+        }
+      }
     },
     "Sold out": {
       "localizations": {
@@ -2061,10 +3677,26 @@
       }
     },
     "Soleplate": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بنکەی ئوتوو"
+          }
+        }
+      }
     },
     "Something else": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شتێکی تر"
+          }
+        }
+      }
     },
     "Sort": {
       "localizations": {
@@ -2077,7 +3709,15 @@
       }
     },
     "Space gray": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خۆڵەمێشی"
+          }
+        }
+      }
     },
     "Specifications": {
       "localizations": {
@@ -2090,13 +3730,37 @@
       }
     },
     "Split air conditioner": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سپلیتی هەوا"
+          }
+        }
+      }
     },
     "Split any order over 3, 6 or 12 months": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەر داواکارییەک دابەش بکە بۆ 3، 6 یان 12 مانگ"
+          }
+        }
+      }
     },
     "Stainless steel": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستێنلێس ستیل"
+          }
+        }
+      }
     },
     "Start exploring": {
       "localizations": {
@@ -2119,16 +3783,48 @@
       }
     },
     "Steam cleaner": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاککەرەوەی هەڵم"
+          }
+        }
+      }
     },
     "Steam generator": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دروستکەری هەڵم"
+          }
+        }
+      }
     },
     "Stock": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆگا"
+          }
+        }
+      }
     },
     "Storage": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیرگەی هەڵگرتن"
+          }
+        }
+      }
     },
     "Store pickup": {
       "localizations": {
@@ -2161,7 +3857,15 @@
       }
     },
     "Sulaymaniyah": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سلێمانی"
+          }
+        }
+      }
     },
     "Summary · %lld items": {
       "localizations": {
@@ -2194,10 +3898,26 @@
       }
     },
     "System": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وەک سیستەم"
+          }
+        }
+      }
     },
     "TV & audio": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تەلەفزیۆن و دەنگ"
+          }
+        }
+      }
     },
     "Tap the heart on anything you love to keep it here.": {
       "localizations": {
@@ -2210,10 +3930,26 @@
       }
     },
     "Tech favorites": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تەکنەلۆژیای دڵخواز"
+          }
+        }
+      }
     },
     "Technology": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تەکنەلۆژیا"
+          }
+        }
+      }
     },
     "Tell us a little more… (10+ characters)": {
       "localizations": {
@@ -2226,7 +3962,15 @@
       }
     },
     "Terms of use": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مەرجەکانی بەکارهێنان"
+          }
+        }
+      }
     },
     "That code didn’t work. Try BOTAN10.": {
       "localizations": {
@@ -2249,28 +3993,92 @@
       }
     },
     "The app keeps your cart, favorites, comparison list, recent searches and viewed products, language, delivery city, display name and demo orders on this iPhone. It does not store passwords or payment details.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەپەکە سەبەتە، دڵخوازەکان، لیستی بەراورد، دوایین گەڕان و بەرهەمە بینراوەکان، زمان، شاری گەیاندن، ناو و داواکارییە نموونەییەکانت لەسەر ئەم ئایفۆنە هەڵدەگرێت. وشەی نهێنی یان زانیاری پارەدان هەڵناگرێت."
+          }
+        }
+      }
     },
     "The coffee corner": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گۆشەی قاوە"
+          }
+        }
+      }
     },
     "The gaming desk": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مێزی یاری"
+          }
+        }
+      }
     },
     "The little details matter.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وردەکارییە بچووکەکان گرنگن."
+          }
+        }
+      }
     },
     "The preview includes delivery to Erbil, Sulaymaniyah, Duhok, Baghdad, Mosul, Kirkuk, and Basra. The sample delivery fee is 5,000 IQD, free for a basket of 100,000 IQD or more.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پێشبینینەکە گەیاندن بۆ هەولێر، سلێمانی، دهۆک، بەغدا، موسڵ، کەرکووک و بەسرە دەگرێتەوە. کرێی گەیاندنی نموونەیی 5,000 دینارە، بۆ سەبەتەی 100,000 دینار یان زیاتر بێبەرامبەرە."
+          }
+        }
+      }
     },
     "The sample policy allows a return request within 7 days for unused items in their original packaging.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیاسەتی نموونەیی ڕێگە بە داوای گەڕاندنەوە دەدات لە ماوەی 7 ڕۆژدا بۆ کاڵای بەکارنەهاتوو لە قوتووی ڕەسەندا."
+          }
+        }
+      }
     },
     "This app is a demonstration. All prices, discounts, ratings, stock levels, warranties, delivery times and financing examples are illustrative and are not a live offer.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەم ئەپە نموونەییە. هەموو نرخ، داشکاندن، هەڵسەنگاندن، کۆگا، گەرەنتی، کاتی گەیاندن و نموونەکانی قیست تەنها بۆ ڕوونکردنەوەن و ئۆفەری ڕاستەقینە نین."
+          }
+        }
+      }
     },
     "This is a complete preview of Botan Mall. Products, prices, ratings, availability, and store policies are sample content. No real orders or payments are processed.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەمە پێشبینینێکی تەواوی بۆتان مۆڵە. بەرهەم، نرخ، هەڵسەنگاندن، بەردەستبوون و سیاسەتەکانی فرۆشگا نموونەیین. هیچ داواکاری یان پارەدانێکی ڕاستەقینە ئەنجام نادرێت."
+          }
+        }
+      }
     },
     "This is a preview. No real order was placed, no payment was collected, and no delivery will be arranged.": {
       "localizations": {
@@ -2283,16 +4091,48 @@
       }
     },
     "This preview runs on your device. Product images ship inside the app; there are no analytics, advertising trackers or store API calls.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئەم پێشبینینە لەسەر ئامێرەکەت کار دەکات. وێنەکان لەناو ئەپەکەدان؛ هیچ شیکاری، بەدواداچوونی ڕیکلام یان پەیوەندی بە سێرڤەرەوە نییە."
+          }
+        }
+      }
     },
     "Today’s best finds": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باشترین هەڵبژاردەکانی ئەمڕۆ"
+          }
+        }
+      }
     },
     "Top deals": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باشترین داشکاندنەکان"
+          }
+        }
+      }
     },
     "Top rated": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەرزترین هەڵسەنگاندن"
+          }
+        }
+      }
     },
     "Topic": {
       "localizations": {
@@ -2345,19 +4185,59 @@
       }
     },
     "Travel ready": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئامادەی گەشت"
+          }
+        }
+      }
     },
     "Trending": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باو"
+          }
+        }
+      }
     },
     "Trending now": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئێستا باوە"
+          }
+        }
+      }
     },
     "Triple cooling": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فێنککردنەوەی سێ قات"
+          }
+        }
+      }
     },
     "True wireless": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تەواو بێ وایەر"
+          }
+        }
+      }
     },
     "Try BOTAN10 for 10% off, up to 50,000 IQD.": {
       "localizations": {
@@ -2380,10 +4260,26 @@
       }
     },
     "Try the calculator": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژمێرەرەکە تاقی بکەرەوە"
+          }
+        }
+      }
     },
     "Type": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جۆر"
+          }
+        }
+      }
     },
     "Typos, synonyms, Arabic and Kurdish all work.": {
       "localizations": {
@@ -2396,19 +4292,59 @@
       }
     },
     "Under 250,000 IQD": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمتر لە 250,000 دینار"
+          }
+        }
+      }
     },
     "Under 50,000": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمتر لە 50,000"
+          }
+        }
+      }
     },
     "Under 50,000 IQD": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمتر لە 50,000 دینار"
+          }
+        }
+      }
     },
     "Under 750,000 IQD": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمتر لە 750,000 دینار"
+          }
+        }
+      }
     },
     "Unused, in original box": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەکارنەهاتوو، لە قوتووی ڕەسەندا"
+          }
+        }
+      }
     },
     "Up to %@": {
       "localizations": {
@@ -2421,7 +4357,15 @@
       }
     },
     "Up to 26% off today": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تا 26% داشکاندن ئەمڕۆ"
+          }
+        }
+      }
     },
     "View bag": {
       "localizations": {
@@ -2434,10 +4378,26 @@
       }
     },
     "Warranty": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەرەنتی"
+          }
+        }
+      }
     },
     "Water tank": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تانکی ئاو"
+          }
+        }
+      }
     },
     "We accept": {
       "localizations": {
@@ -2470,13 +4430,37 @@
       }
     },
     "What happens to my information?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زانیارییەکانم چییان لێ دێت؟"
+          }
+        }
+      }
     },
     "Where do you deliver?": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بۆ کوێ دەگەیەنن؟"
+          }
+        }
+      }
     },
     "White": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سپی"
+          }
+        }
+      }
     },
     "Wishlist": {
       "localizations": {
@@ -2489,13 +4473,37 @@
       }
     },
     "Within your budget": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە سنووری بودجەکەتدا"
+          }
+        }
+      }
     },
     "Yellow / black": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زەرد / ڕەش"
+          }
+        }
+      }
     },
     "Yes": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەڵێ"
+          }
+        }
+      }
     },
     "You can change it any time in Account.": {
       "localizations": {
@@ -2508,7 +4516,15 @@
       }
     },
     "You might also like": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لەوانەیە ئەمانەشت بەدڵ بێت"
+          }
+        }
+      }
     },
     "Your bag is empty": {
       "localizations": {
@@ -2521,7 +4537,15 @@
       }
     },
     "Your cart, favorites, settings and demo orders stay on this device. Checkout contact details are not saved. Nothing is sent to a server.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سەبەتە، دڵخوازەکان، ڕێکخستن و داواکارییە نموونەییەکانت لەسەر ئەم ئامێرە دەمێننەوە. زانیاری پەیوەندی پارەدان پاشەکەوت ناکرێت. هیچ شتێک بۆ سێرڤەر نانێردرێت."
+          }
+        }
+      }
     },
     "Your complete setup is in your bag.": {
       "localizations": {
@@ -2574,7 +4598,15 @@
       }
     },
     "Your good hair day, made easier. Dry, curl, and shape with thoughtfully engineered airflow and controlled heat.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕۆژێکی باش بۆ قژت، ئاسانتر. وشک بکەرەوە، لوول بکە و شێوە بدە بە ڕەوتی بای ورد و گەرمی کۆنترۆڵکراو."
+          }
+        }
+      }
     },
     "Your home. Your tech. Your mall.": {
       "localizations": {
@@ -2587,7 +4619,15 @@
       }
     },
     "Your morning, made.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەیانییەکەت، ئامادەیە."
+          }
+        }
+      }
     },
     "Your name": {
       "localizations": {
@@ -2610,16 +4650,48 @@
       }
     },
     "Your own little world of sound. Rich, detailed audio meets soft ear cushions and beautifully simple controls.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جیهانی بچووکی دەنگی خۆت. دەنگی دەوڵەمەند و ورد لەگەڵ بالیفی نەرم و کۆنترۆڵی سادە."
+          }
+        }
+      }
     },
     "Your picks": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەڵبژاردەکانت"
+          }
+        }
+      }
     },
     "Your privacy feels right at home.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تایبەتمەندییەکەت پارێزراوە وەک لە ماڵی خۆتدا."
+          }
+        }
+      }
     },
     "Your tea break starts here. A simple, dependable kettle with a comfortable handle and easy-pour spout.": {
-      "extractionState": "manual"
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پشووی چاکەت لێرەوە دەست پێدەکات. کترییەکی سادە و متمانەپێکراو لەگەڵ دەسکی ئاسوودە."
+          }
+        }
+      }
     },
     "You’ve unlocked free delivery": {
       "localizations": {
