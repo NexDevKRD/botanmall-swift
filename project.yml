@@ -1,6 +1,7 @@
 name: BotanMall
 options:
   bundleIdPrefix: com.botanmall
+  developmentLanguage: en
   deploymentTarget:
     iOS: "26.1"
 settings:
@@ -9,6 +10,8 @@ settings:
     SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
     SWIFT_APPROACHABLE_CONCURRENCY: YES
     GENERATE_INFOPLIST_FILE: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
@@ -19,6 +22,7 @@ targets:
     info:
       path: BotanMall/Info.plist
       properties:
+        CFBundleLocalizations: [en, ckb, ar]
         CFBundleURLTypes:
           - CFBundleURLName: com.botanmall.app
             CFBundleURLSchemes: [botanmall]
