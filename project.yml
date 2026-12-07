@@ -1,0 +1,38 @@
+name: BotanMall
+options:
+  bundleIdPrefix: com.botanmall
+  deploymentTarget:
+    iOS: "26.1"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    GENERATE_INFOPLIST_FILE: YES
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  BotanMall:
+    type: application
+    platform: iOS
+    sources: [BotanMall]
+    info:
+      path: BotanMall/Info.plist
+      properties:
+        CFBundleURLTypes:
+          - CFBundleURLName: com.botanmall.app
+            CFBundleURLSchemes: [botanmall]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.botanmall.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: Botan Mall
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+schemes:
+  BotanMall:
+    build:
+      targets:
+        BotanMall: all
