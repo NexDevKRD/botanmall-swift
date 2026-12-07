@@ -30,3 +30,18 @@ Needs Xcode 26.1+ and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew i
 - Deep links: `botanmall://product/4`, `category/tvs`, `deals`, `cart`, `checkout`, `search?q=tv`, `order/BM-…`, `wishlist`, `brands`, `info/delivery`
 - Tap the current tab again to go back to its first screen
 - Debug builds: `-open botanmall://product/4` opens a screen, `-homeY 1500` scrolls Home (for screenshots)
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `BotanMall/Catalog.swift` | Products, categories, setups, payments (sample data) |
+| `BotanMall/Shop.swift` | Search, filters, cart rules (ported from the web `shop.js`) |
+| `BotanMall/Store.swift` | App state and navigation, saved to UserDefaults, strings for each language |
+| `BotanMall/DeepLink.swift` | `botanmall://` URL parsing |
+| `BotanMall/SearchView.swift` | Search tab and list-style result row |
+| `BotanMall/Brand.swift` | Logo shapes (from the web SVG) and appearance setting |
+| `BotanMall/InfoViews.swift` | Brands, help pages, installment calculator |
+| `BotanMall/Localizable.xcstrings` | All translations (Kurdish `ckb`, Arabic `ar`) |
+| `BotanMall/*View*.swift` | Screens |
+| `BotanMallTests/` | Shop rule, store and deep link tests |
