@@ -325,6 +325,12 @@
             "state": "translated",
             "value": "شتێکی زیاتر بۆ هەموو ڕۆژێکت."
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المزيد لكل يوم من أيامك."
+          }
         }
       }
     },
@@ -431,6 +437,12 @@
             "state": "translated",
             "value": "هەژمار"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسابي"
+          }
         }
       }
     },
@@ -491,6 +503,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "بیخە سەبەتەوە"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف إلى السلة"
           }
         }
       }
@@ -650,6 +668,12 @@
             "state": "translated",
             "value": "بەغدا"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بغداد"
+          }
         }
       }
     },
@@ -660,6 +684,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "بەسرە"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البصرة"
           }
         }
       }
@@ -906,6 +936,12 @@
             "state": "translated",
             "value": "بەشەکان"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأقسام"
+          }
         }
       }
     },
@@ -967,6 +1003,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "زمانەکەت هەڵبژێرە"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر لغتك"
           }
         }
       }
@@ -1180,6 +1222,12 @@
             "state": "translated",
             "value": "بەردەوام بە"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
+          }
         }
       }
     },
@@ -1330,6 +1378,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "گەیاندن بۆ %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التوصيل إلى %@"
           }
         }
       }
@@ -1497,6 +1551,12 @@
             "state": "translated",
             "value": "دهۆک"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دهوك"
+          }
         }
       }
     },
@@ -1559,6 +1619,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "هەولێر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أربيل"
           }
         }
       }
@@ -1999,6 +2065,12 @@
             "state": "translated",
             "value": "یارمەتی و پشتگیری"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المساعدة والدعم"
+          }
         }
       }
     },
@@ -2008,6 +2080,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "سەرەکی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرئيسية"
           }
         }
       }
@@ -2051,6 +2129,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "داشکاندنەکان"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عروض مميزة"
           }
         }
       }
@@ -2229,6 +2313,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "کەرکووک"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كركوك"
           }
         }
       }
@@ -2479,6 +2569,12 @@
             "state": "translated",
             "value": "موسڵ"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموصل"
+          }
         }
       }
     },
@@ -2499,6 +2595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "سەبەتەکەم"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سلتي"
           }
         }
       }
@@ -3429,6 +3531,12 @@
             "state": "translated",
             "value": "گەڕان"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بحث"
+          }
         }
       }
     },
@@ -3513,6 +3621,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ئێستا بکڕە"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسوق الآن"
           }
         }
       }
@@ -3864,6 +3978,12 @@
             "state": "translated",
             "value": "سلێمانی"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السليمانية"
+          }
         }
       }
     },
@@ -4109,6 +4229,12 @@
             "state": "translated",
             "value": "باشترین هەڵبژاردەکانی ئەمڕۆ"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أفضل اختيارات اليوم"
+          }
         }
       }
     },
@@ -4170,6 +4296,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "بەدواداچوونی داواکاری"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تتبع الطلب"
           }
         }
       }
@@ -4426,6 +4558,12 @@
             "state": "translated",
             "value": "بەدوای چی دەگەڕێیت؟"
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عن ماذا تبحث؟"
+          }
         }
       }
     },
@@ -4468,6 +4606,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "دڵخوازەکان"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المفضلة"
           }
         }
       }
