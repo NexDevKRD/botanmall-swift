@@ -45,3 +45,5 @@ Needs Xcode 26.1+ and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew i
 | `BotanMall/Localizable.xcstrings` | All translations (Kurdish `ckb`, Arabic `ar`) |
 | `BotanMall/*View*.swift` | Screens |
 | `BotanMallTests/` | Shop rule, store and deep link tests |
+
+All prices and stock are sample data. Nothing is sent anywhere.
