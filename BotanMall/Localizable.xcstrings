@@ -1,0 +1,974 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ is in your bag.": {},
+    "%@ is sold out right now.": {},
+    "%@, %lld products": {},
+    "%lld": {},
+    "%lld left": {},
+    "%lld matches": {},
+    "%lld months": {},
+    "%lld products": {},
+    "%lld results": {},
+    "%lld to compare": {},
+    "%lld/3": {},
+    "(%lld)": {},
+    "/ month": {},
+    "0.8 liters": {
+      "extractionState": "manual"
+    },
+    "1 liter": {
+      "extractionState": "manual"
+    },
+    "1 year": {
+      "extractionState": "manual"
+    },
+    "1-year warranty": {},
+    "1.7 liters": {
+      "extractionState": "manual"
+    },
+    "4.1 liters": {
+      "extractionState": "manual"
+    },
+    "7-day returns": {
+      "extractionState": "manual"
+    },
+    "7-day returns on unused items": {},
+    "7-day returns, 1-year warranty": {
+      "extractionState": "manual"
+    },
+    "7.3 liters": {
+      "extractionState": "manual"
+    },
+    "A brilliant camera system, a smooth ProMotion display, and performance that keeps up with your everyday.": {
+      "extractionState": "manual"
+    },
+    "A first coffee. A favorite movie. A home that feels just right. Botan Mall brings the things you need and the things you love together in one place.": {},
+    "A fresh look in no time. Give everyday outfits a quick refresh without setting up an ironing board.": {
+      "extractionState": "manual"
+    },
+    "A fresh start for every room. Lightweight, cordless cleaning that makes quick everyday tidy-ups feel effortless.": {
+      "extractionState": "manual"
+    },
+    "A good conversation starts here.": {},
+    "A little about you": {},
+    "A little empty at checkout.": {},
+    "A little help goes a long way.": {
+      "extractionState": "manual"
+    },
+    "A little less waiting around. Keep your daily devices powered with a compact dual-port charger.": {
+      "extractionState": "manual"
+    },
+    "A little more about Botan.": {
+      "extractionState": "manual"
+    },
+    "A little more for your everyday.": {},
+    "A little more help": {},
+    "A little motivation on your wrist. Stay connected and make room for a healthier everyday.": {
+      "extractionState": "manual"
+    },
+    "A little now. A little later.": {},
+    "A little something to look forward to": {
+      "extractionState": "manual"
+    },
+    "A more comfortable home, all year round. Efficient cooling and heating with easy everyday controls.": {
+      "extractionState": "manual"
+    },
+    "A new home for your favorite worlds. Gaming-ready performance with a full-size display and responsive controls.": {
+      "extractionState": "manual"
+    },
+    "A proper coffee moment, right at home. From your morning espresso to an afternoon latte, just choose your favorite capsule.": {
+      "extractionState": "manual"
+    },
+    "About Botan Mall": {
+      "extractionState": "manual"
+    },
+    "About this product": {},
+    "Account": {},
+    "Active": {
+      "extractionState": "manual"
+    },
+    "Add %@ more for free delivery": {},
+    "Add %@ to cart": {},
+    "Add something to your bag first.": {},
+    "Add the set": {},
+    "Add to cart": {},
+    "Add up to 3 products from their page.": {},
+    "Added to compare (%lld/3).": {},
+    "All": {
+      "extractionState": "manual"
+    },
+    "All brands": {},
+    "All products": {
+      "extractionState": "manual"
+    },
+    "Amount": {},
+    "An easier start to your day. Choose your heat setting, style your way, and finish with a cool shot.": {
+      "extractionState": "manual"
+    },
+    "Any budget": {
+      "extractionState": "manual"
+    },
+    "App control": {
+      "extractionState": "manual"
+    },
+    "Appearance": {},
+    "Apply": {},
+    "Assistant": {
+      "extractionState": "manual"
+    },
+    "Auto shut-off": {
+      "extractionState": "manual"
+    },
+    "BOTAN10 applied. Nice find.": {},
+    "Baghdad": {
+      "extractionState": "manual"
+    },
+    "Basra": {
+      "extractionState": "manual"
+    },
+    "Beautiful from the outside. Thoughtful on the inside. Keep the whole family’s favorites organized and fresh.": {
+      "extractionState": "manual"
+    },
+    "Bestseller": {
+      "extractionState": "manual"
+    },
+    "Big meals, little effort. The spacious family-size basket gives your favorite recipes room to get deliciously crispy.": {
+      "extractionState": "manual"
+    },
+    "Big screen, big sound, best seat at home.": {
+      "extractionState": "manual"
+    },
+    "Black": {
+      "extractionState": "manual"
+    },
+    "Blue / white": {
+      "extractionState": "manual"
+    },
+    "Botan Mall": {},
+    "Botan Mall concept app. Brand copy and all store details are for preview.": {},
+    "Botan Mall preview · sample products, prices and stock. Everything stays on this device.": {},
+    "Brand": {
+      "extractionState": "manual"
+    },
+    "Brands": {},
+    "Bring a little more cinema home with a crisp picture, elegant design, and easy access to your entertainment.": {
+      "extractionState": "manual"
+    },
+    "Bring the big night home.": {
+      "extractionState": "manual"
+    },
+    "Browse": {
+      "extractionState": "manual"
+    },
+    "Budget": {
+      "extractionState": "manual"
+    },
+    "Buy it again": {},
+    "Calculator only. Assumes no fees or interest. Financing is not connected; provider approval, fees and terms apply.": {},
+    "Can I return a product?": {
+      "extractionState": "manual"
+    },
+    "Capacity": {
+      "extractionState": "manual"
+    },
+    "Cash": {},
+    "Cash on collection": {
+      "extractionState": "manual"
+    },
+    "Cash on delivery": {
+      "extractionState": "manual"
+    },
+    "Categories": {},
+    "Ceramic": {
+      "extractionState": "manual"
+    },
+    "Check the reference on your confirmation, like BM-XXXXXXX.": {},
+    "Checkout": {},
+    "Checkout creates a demo record on this device only. It does not charge money, reserve stock or request shipment.": {
+      "extractionState": "manual"
+    },
+    "Choose a valid product and quantity.": {},
+    "Choose your language": {},
+    "City": {},
+    "Clean black glass": {
+      "extractionState": "manual"
+    },
+    "Clear": {},
+    "Clear bag, favorites, compare and demo orders?": {},
+    "Clear comparison": {},
+    "Coanda airflow": {
+      "extractionState": "manual"
+    },
+    "Coffee favorite": {
+      "extractionState": "manual"
+    },
+    "Coffee, kettle and blender for a slow start.": {
+      "extractionState": "manual"
+    },
+    "Color": {
+      "extractionState": "manual"
+    },
+    "Color that brings stories to life. Settle in for your favorite shows, beautifully presented on a big screen.": {
+      "extractionState": "manual"
+    },
+    "Come home to a cleaner floor. A helping hand for everyday dust and the corners you would rather skip.": {
+      "extractionState": "manual"
+    },
+    "Compare": {},
+    "Compare up to 3 finds. Remove one to add another.": {},
+    "Complete looks, one tap away.": {
+      "extractionState": "manual"
+    },
+    "Compressor": {
+      "extractionState": "manual"
+    },
+    "Connectivity": {
+      "extractionState": "manual"
+    },
+    "Connector": {
+      "extractionState": "manual"
+    },
+    "Console, controller and headset in one go.": {
+      "extractionState": "manual"
+    },
+    "Contact form preview complete. No message was sent.": {},
+    "Continue": {},
+    "Control": {
+      "extractionState": "manual"
+    },
+    "Controllers": {
+      "extractionState": "manual"
+    },
+    "Controls": {
+      "extractionState": "manual"
+    },
+    "Cool shot": {
+      "extractionState": "manual"
+    },
+    "Cooling": {
+      "extractionState": "manual"
+    },
+    "Cooling & heating": {
+      "extractionState": "manual"
+    },
+    "Cooling / heating": {
+      "extractionState": "manual"
+    },
+    "Coupon BOTAN10": {},
+    "Coupon code": {},
+    "Crispy favorites, less effort. Make everyday meals a little lighter with fast, even hot-air cooking.": {
+      "extractionState": "manual"
+    },
+    "Dark": {
+      "extractionState": "manual"
+    },
+    "Delete the app or use Account › Reset demo data to remove everything.": {
+      "extractionState": "manual"
+    },
+    "Delivered": {
+      "extractionState": "manual"
+    },
+    "Delivering to %@": {},
+    "Delivery": {},
+    "Delivery %@ · free over %@": {},
+    "Delivery & collection": {
+      "extractionState": "manual"
+    },
+    "Delivery city": {},
+    "Delivery city, %@": {},
+    "Delivery question": {
+      "extractionState": "manual"
+    },
+    "Demo checkout. Use sample details: no real order, payment or delivery is created.": {},
+    "Demo tracking moves one step every two minutes.": {},
+    "Detachable Joy-Con": {
+      "extractionState": "manual"
+    },
+    "Details": {},
+    "Did you mean": {},
+    "Digital": {
+      "extractionState": "manual"
+    },
+    "Discover trusted brands for all the things you love to do.": {},
+    "Display": {
+      "extractionState": "manual"
+    },
+    "Done": {},
+    "Duhok": {
+      "extractionState": "manual"
+    },
+    "Electronics and home essentials, delivered across Iraq.": {
+      "extractionState": "manual"
+    },
+    "Email (optional)": {},
+    "Email address": {},
+    "Ends in": {},
+    "Energy saver": {
+      "extractionState": "manual"
+    },
+    "Erbil": {
+      "extractionState": "manual"
+    },
+    "Everyday essential": {
+      "extractionState": "manual"
+    },
+    "Everything": {
+      "extractionState": "manual"
+    },
+    "Explore how a purchase could be split into monthly payments.": {},
+    "Explore the store": {
+      "extractionState": "manual"
+    },
+    "FIB, Qi, ZainCash, cash": {
+      "extractionState": "manual"
+    },
+    "Family favorite": {
+      "extractionState": "manual"
+    },
+    "Featured": {
+      "extractionState": "manual"
+    },
+    "Filters": {},
+    "Filtration": {
+      "extractionState": "manual"
+    },
+    "Find something you love and it will wait for you here.": {},
+    "Find your next upgrade": {},
+    "Find your pick": {},
+    "For work that goes further. A gorgeous display, powerful performance, and a design you can take anywhere.": {
+      "extractionState": "manual"
+    },
+    "For you": {
+      "extractionState": "manual"
+    },
+    "Free": {
+      "extractionState": "manual"
+    },
+    "Free delivery": {},
+    "Free delivery on orders over 100,000 IQD": {
+      "extractionState": "manual"
+    },
+    "Free delivery to %@": {},
+    "Fresh deals. Every day.": {},
+    "Freshen your home with the power of steam. A versatile cleaning companion for sealed floors and hard surfaces.": {
+      "extractionState": "manual"
+    },
+    "From a quiet evening in to play on the go. Discover new worlds with a versatile console made for shared adventures.": {
+      "extractionState": "manual"
+    },
+    "From our mall to your door.": {
+      "extractionState": "manual"
+    },
+    "From smoothies to sauces, make more of your fresh ingredients with a simple everyday blender.": {
+      "extractionState": "manual"
+    },
+    "Full name": {},
+    "Gamer favorite": {
+      "extractionState": "manual"
+    },
+    "Gaming": {
+      "extractionState": "manual"
+    },
+    "Get in touch": {
+      "extractionState": "manual"
+    },
+    "Getting it to you": {},
+    "Gold": {
+      "extractionState": "manual"
+    },
+    "Good brands, good company. Familiar names, thoughtfully chosen.": {},
+    "Good finds. Even better prices.": {
+      "extractionState": "manual"
+    },
+    "Graphics": {
+      "extractionState": "manual"
+    },
+    "Graphite": {
+      "extractionState": "manual"
+    },
+    "Great sound that goes everywhere. A pocket-friendly pair of wireless earbuds for calls, music, and moments to yourself.": {
+      "extractionState": "manual"
+    },
+    "Great value": {
+      "extractionState": "manual"
+    },
+    "Handheld": {
+      "extractionState": "manual"
+    },
+    "Handpicked for everyday life.": {
+      "extractionState": "manual"
+    },
+    "Heat control": {
+      "extractionState": "manual"
+    },
+    "Heat settings": {
+      "extractionState": "manual"
+    },
+    "Help": {
+      "extractionState": "manual"
+    },
+    "Help & support": {},
+    "Home": {},
+    "Home appliances": {
+      "extractionState": "manual"
+    },
+    "Home upgrades": {
+      "extractionState": "manual"
+    },
+    "Hot deal": {
+      "extractionState": "manual"
+    },
+    "Hot deals": {},
+    "How can I pay?": {
+      "extractionState": "manual"
+    },
+    "How do I track an order?": {
+      "extractionState": "manual"
+    },
+    "How you’d like to pay": {},
+    "Illustrative monthly payment": {},
+    "In bag": {
+      "extractionState": "manual"
+    },
+    "In progress": {},
+    "In stock": {
+      "extractionState": "manual"
+    },
+    "In stock only": {},
+    "In stock, ready to ship": {},
+    "Installment calculator": {},
+    "Installments": {},
+    "Intelligent": {
+      "extractionState": "manual"
+    },
+    "Inverter": {
+      "extractionState": "manual"
+    },
+    "Is this a live store?": {
+      "extractionState": "manual"
+    },
+    "Items": {},
+    "Keep exploring": {},
+    "Kirkuk": {
+      "extractionState": "manual"
+    },
+    "Kitchen & coffee": {
+      "extractionState": "manual"
+    },
+    "Kitchen heroes": {
+      "extractionState": "manual"
+    },
+    "Language": {},
+    "Laptops & computing": {
+      "extractionState": "manual"
+    },
+    "Layout": {
+      "extractionState": "manual"
+    },
+    "Let’s talk about your everyday.": {
+      "extractionState": "manual"
+    },
+    "Level up": {
+      "extractionState": "manual"
+    },
+    "Light": {
+      "extractionState": "manual"
+    },
+    "Lighting": {
+      "extractionState": "manual"
+    },
+    "Looking for": {
+      "extractionState": "manual"
+    },
+    "Made for your everyday. Useful finds for real homes.": {},
+    "Make every keypress count. A compact gaming keyboard with satisfying switches and customizable lighting.": {
+      "extractionState": "manual"
+    },
+    "Make movie night the best night. Enjoy a beautifully detailed 4K picture and all your favorite streaming apps.": {
+      "extractionState": "manual"
+    },
+    "Make room for your next level.": {
+      "extractionState": "manual"
+    },
+    "Material": {
+      "extractionState": "manual"
+    },
+    "Mechanical": {
+      "extractionState": "manual"
+    },
+    "Memory": {
+      "extractionState": "manual"
+    },
+    "Method": {},
+    "Mobiles & tablets": {
+      "extractionState": "manual"
+    },
+    "Modes": {
+      "extractionState": "manual"
+    },
+    "Months": {},
+    "More power for wherever life takes you. A compact backup battery that slips easily into your bag.": {
+      "extractionState": "manual"
+    },
+    "Mosul": {
+      "extractionState": "manual"
+    },
+    "Movie night in": {
+      "extractionState": "manual"
+    },
+    "My cart": {},
+    "Navy": {
+      "extractionState": "manual"
+    },
+    "Neon red / black": {
+      "extractionState": "manual"
+    },
+    "New arrival": {
+      "extractionState": "manual"
+    },
+    "Newest": {
+      "extractionState": "manual"
+    },
+    "Nickel / copper": {
+      "extractionState": "manual"
+    },
+    "No orders yet": {},
+    "Noise cancellation": {
+      "extractionState": "manual"
+    },
+    "Nothing here yet": {},
+    "Nothing saved yet": {},
+    "Nothing to compare": {},
+    "On every product": {
+      "extractionState": "manual"
+    },
+    "On orders over 100,000 IQD": {
+      "extractionState": "manual"
+    },
+    "On sale": {
+      "extractionState": "manual"
+    },
+    "On sale (20% off or more)": {},
+    "On the way": {
+      "extractionState": "manual"
+    },
+    "Only %lld %@ available.": {},
+    "Only %lld left — order soon": {},
+    "Optical": {
+      "extractionState": "manual"
+    },
+    "Or pick it up in store, free": {},
+    "Order placed": {
+      "extractionState": "manual"
+    },
+    "Order reference": {},
+    "Order reference, e.g. BM-…": {},
+    "Orders": {
+      "extractionState": "manual"
+    },
+    "Our brands": {
+      "extractionState": "manual"
+    },
+    "Output": {
+      "extractionState": "manual"
+    },
+    "Packed with care": {
+      "extractionState": "manual"
+    },
+    "Pay how you like": {},
+    "Pay over time": {},
+    "Pay with": {},
+    "Pay with FIB, NassPay, FastPay, Qi Card, ZainCash, or cash on delivery or collection. In this preview no payment is taken.": {
+      "extractionState": "manual"
+    },
+    "Pay with FIB, Qi, ZainCash or cash": {
+      "extractionState": "manual"
+    },
+    "Pay your way": {
+      "extractionState": "manual"
+    },
+    "Payment": {},
+    "Personal care": {
+      "extractionState": "manual"
+    },
+    "Phone number (0750 000 0000)": {},
+    "Pick up in store for free": {
+      "extractionState": "manual"
+    },
+    "Pick up where you left off": {
+      "extractionState": "manual"
+    },
+    "Pickup": {
+      "extractionState": "manual"
+    },
+    "Place a demo order from checkout, then open Track order with the reference on the confirmation screen.": {
+      "extractionState": "manual"
+    },
+    "Place demo order · %@": {},
+    "Placed": {},
+    "Please add your name and a valid phone number.": {
+      "extractionState": "manual"
+    },
+    "Please add your name, a valid phone number and a delivery address.": {
+      "extractionState": "manual"
+    },
+    "Popular": {
+      "extractionState": "manual"
+    },
+    "Popular right now": {},
+    "Popular searches": {
+      "extractionState": "manual"
+    },
+    "Ports": {
+      "extractionState": "manual"
+    },
+    "Power": {
+      "extractionState": "manual"
+    },
+    "Precision you can feel. Lightweight, comfortable control for your everyday play.": {
+      "extractionState": "manual"
+    },
+    "Preferences": {},
+    "Premium pick": {
+      "extractionState": "manual"
+    },
+    "Pressure": {
+      "extractionState": "manual"
+    },
+    "Preview form. Your message won’t be sent.": {},
+    "Preview message": {},
+    "Preview store · sample prices and stock · no real orders or payments.": {},
+    "Price": {},
+    "Price: high to low": {
+      "extractionState": "manual"
+    },
+    "Price: low to high": {
+      "extractionState": "manual"
+    },
+    "Privacy": {
+      "extractionState": "manual"
+    },
+    "Processor": {
+      "extractionState": "manual"
+    },
+    "Product advice": {
+      "extractionState": "manual"
+    },
+    "Product not found": {},
+    "Product photography and brand marks remain the property of their owners.": {
+      "extractionState": "manual"
+    },
+    "Purchase amount (IQD)": {},
+    "Rated %.1f from %lld reviews": {},
+    "Rating": {
+      "extractionState": "manual"
+    },
+    "Ready for the next thing. A comfortable full-size laptop for busy workdays, study sessions, and everything between.": {
+      "extractionState": "manual"
+    },
+    "Recent": {
+      "extractionState": "manual"
+    },
+    "Recent searches": {
+      "extractionState": "manual"
+    },
+    "Recently viewed": {
+      "extractionState": "manual"
+    },
+    "Reference": {},
+    "Remove": {},
+    "Remove from compare": {},
+    "Remove from wishlist": {},
+    "Reset": {},
+    "Reset demo data": {},
+    "Reset everything": {},
+    "Reset filters": {},
+    "Returns & warranty": {
+      "extractionState": "manual"
+    },
+    "Robot vacuum": {
+      "extractionState": "manual"
+    },
+    "Room-filling sound in a beautifully compact speaker. Put your music, timers, and smart home controls within easy reach.": {
+      "extractionState": "manual"
+    },
+    "Rotary dial": {
+      "extractionState": "manual"
+    },
+    "Sample 0% plan for this preview. Real terms depend on the provider.": {},
+    "Save": {},
+    "Save %@": {},
+    "Save to wishlist": {},
+    "Saved": {
+      "extractionState": "manual"
+    },
+    "Search": {},
+    "Search Botan Mall": {},
+    "Seasonal favorite": {
+      "extractionState": "manual"
+    },
+    "See all": {},
+    "See deals": {
+      "extractionState": "manual"
+    },
+    "Sensor": {
+      "extractionState": "manual"
+    },
+    "Set the perfect temperature and settle in. Quiet, dependable comfort for your favorite room.": {
+      "extractionState": "manual"
+    },
+    "Shop by category": {
+      "extractionState": "manual"
+    },
+    "Shop now": {},
+    "Shop the setup": {
+      "extractionState": "manual"
+    },
+    "Shop with a little peace of mind.": {
+      "extractionState": "manual"
+    },
+    "Shopping": {},
+    "Shopping help": {
+      "extractionState": "manual"
+    },
+    "Show": {},
+    "Show as grid": {},
+    "Show as list": {},
+    "Silver": {
+      "extractionState": "manual"
+    },
+    "Simply effortless listening. Pop them in, connect, and bring your favorite soundtrack along.": {
+      "extractionState": "manual"
+    },
+    "Small but mighty": {
+      "extractionState": "manual"
+    },
+    "Smart living": {
+      "extractionState": "manual"
+    },
+    "Smart platform": {
+      "extractionState": "manual"
+    },
+    "Smooth out the everyday. Powerful steam and an easy-glide soleplate make light work of the laundry pile.": {
+      "extractionState": "manual"
+    },
+    "Sold out": {},
+    "Sold out for now": {},
+    "Soleplate": {
+      "extractionState": "manual"
+    },
+    "Something else": {
+      "extractionState": "manual"
+    },
+    "Sort": {},
+    "Space gray": {
+      "extractionState": "manual"
+    },
+    "Specifications": {},
+    "Split air conditioner": {
+      "extractionState": "manual"
+    },
+    "Split any order over 3, 6 or 12 months": {
+      "extractionState": "manual"
+    },
+    "Stainless steel": {
+      "extractionState": "manual"
+    },
+    "Start exploring": {},
+    "Status": {},
+    "Steam cleaner": {
+      "extractionState": "manual"
+    },
+    "Steam generator": {
+      "extractionState": "manual"
+    },
+    "Stock": {
+      "extractionState": "manual"
+    },
+    "Storage": {
+      "extractionState": "manual"
+    },
+    "Store pickup": {},
+    "Street, building, nearest landmark": {},
+    "Subtotal": {},
+    "Sulaymaniyah": {
+      "extractionState": "manual"
+    },
+    "Summary · %lld items": {},
+    "Switch to dark mode": {},
+    "Switch to light mode": {},
+    "System": {
+      "extractionState": "manual"
+    },
+    "TV & audio": {
+      "extractionState": "manual"
+    },
+    "Tap the heart on anything you love to keep it here.": {},
+    "Tech favorites": {
+      "extractionState": "manual"
+    },
+    "Technology": {
+      "extractionState": "manual"
+    },
+    "Tell us a little more… (10+ characters)": {},
+    "Terms of use": {
+      "extractionState": "manual"
+    },
+    "That code didn’t work. Try BOTAN10.": {},
+    "That’s a great find.": {},
+    "The app keeps your cart, favorites, comparison list, recent searches and viewed products, language, delivery city, display name and demo orders on this iPhone. It does not store passwords or payment details.": {
+      "extractionState": "manual"
+    },
+    "The coffee corner": {
+      "extractionState": "manual"
+    },
+    "The gaming desk": {
+      "extractionState": "manual"
+    },
+    "The little details matter.": {
+      "extractionState": "manual"
+    },
+    "The preview includes delivery to Erbil, Sulaymaniyah, Duhok, Baghdad, Mosul, Kirkuk, and Basra. The sample delivery fee is 5,000 IQD, free for a basket of 100,000 IQD or more.": {
+      "extractionState": "manual"
+    },
+    "The sample policy allows a return request within 7 days for unused items in their original packaging.": {
+      "extractionState": "manual"
+    },
+    "This app is a demonstration. All prices, discounts, ratings, stock levels, warranties, delivery times and financing examples are illustrative and are not a live offer.": {
+      "extractionState": "manual"
+    },
+    "This is a complete preview of Botan Mall. Products, prices, ratings, availability, and store policies are sample content. No real orders or payments are processed.": {
+      "extractionState": "manual"
+    },
+    "This is a preview. No real order was placed, no payment was collected, and no delivery will be arranged.": {},
+    "This preview runs on your device. Product images ship inside the app; there are no analytics, advertising trackers or store API calls.": {
+      "extractionState": "manual"
+    },
+    "Today’s best finds": {
+      "extractionState": "manual"
+    },
+    "Top deals": {
+      "extractionState": "manual"
+    },
+    "Top rated": {
+      "extractionState": "manual"
+    },
+    "Topic": {},
+    "Total": {},
+    "Track": {},
+    "Track order": {},
+    "Track this order": {},
+    "Travel ready": {
+      "extractionState": "manual"
+    },
+    "Trending": {
+      "extractionState": "manual"
+    },
+    "Trending now": {
+      "extractionState": "manual"
+    },
+    "Triple cooling": {
+      "extractionState": "manual"
+    },
+    "True wireless": {
+      "extractionState": "manual"
+    },
+    "Try BOTAN10 for 10% off, up to 50,000 IQD.": {},
+    "Try another word, or loosen your filters.": {},
+    "Try the calculator": {
+      "extractionState": "manual"
+    },
+    "Type": {
+      "extractionState": "manual"
+    },
+    "Typos, synonyms, Arabic and Kurdish all work.": {},
+    "Under 250,000 IQD": {
+      "extractionState": "manual"
+    },
+    "Under 50,000": {
+      "extractionState": "manual"
+    },
+    "Under 50,000 IQD": {
+      "extractionState": "manual"
+    },
+    "Under 750,000 IQD": {
+      "extractionState": "manual"
+    },
+    "Unused, in original box": {
+      "extractionState": "manual"
+    },
+    "Up to %@": {},
+    "Up to 26% off today": {
+      "extractionState": "manual"
+    },
+    "View bag": {},
+    "Warranty": {
+      "extractionState": "manual"
+    },
+    "Water tank": {
+      "extractionState": "manual"
+    },
+    "We accept": {},
+    "We couldn’t find that order": {},
+    "What are you looking for?": {},
+    "What happens to my information?": {
+      "extractionState": "manual"
+    },
+    "Where do you deliver?": {
+      "extractionState": "manual"
+    },
+    "White": {
+      "extractionState": "manual"
+    },
+    "Wishlist": {},
+    "Within your budget": {
+      "extractionState": "manual"
+    },
+    "Yellow / black": {
+      "extractionState": "manual"
+    },
+    "Yes": {
+      "extractionState": "manual"
+    },
+    "You can change it any time in Account.": {},
+    "You might also like": {
+      "extractionState": "manual"
+    },
+    "Your bag is empty": {},
+    "Your cart, favorites, settings and demo orders stay on this device. Checkout contact details are not saved. Nothing is sent to a server.": {
+      "extractionState": "manual"
+    },
+    "Your complete setup is in your bag.": {},
+    "Your demo order is saved on this device.": {},
+    "Your demo orders": {},
+    "Your demo orders will show up here.": {},
+    "Your favorites": {},
+    "Your good hair day, made easier. Dry, curl, and shape with thoughtfully engineered airflow and controlled heat.": {
+      "extractionState": "manual"
+    },
+    "Your home. Your tech. Your mall.": {},
+    "Your morning, made.": {
+      "extractionState": "manual"
+    },
+    "Your name": {},
+    "Your orders": {},
+    "Your own little world of sound. Rich, detailed audio meets soft ear cushions and beautifully simple controls.": {
+      "extractionState": "manual"
+    },
+    "Your picks": {
+      "extractionState": "manual"
+    },
+    "Your privacy feels right at home.": {
+      "extractionState": "manual"
+    },
+    "Your tea break starts here. A simple, dependable kettle with a comfortable handle and easy-pour spout.": {
+      "extractionState": "manual"
+    },
+    "You’ve unlocked free delivery": {},
+    "× %lld months": {},
+    "×%lld": {},
+    "−%lld%%": {}
+  },
+  "version": "1.0"
+}
