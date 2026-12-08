@@ -314,10 +314,12 @@ private struct PromoCarousel: View {
                 }
                 .frame(maxWidth: s.photo ? 190 : .infinity, alignment: .leading)
                 Spacer(minLength: 0)
-                BundleImage(name: s.image).padding(10)
-                    .frame(width: 118, height: 118)
-                    .background(.white, in: .circle)
-                    .shadow(color: .black.opacity(0.25), radius: 12, y: 6)
+                if !s.photo {
+                    BundleImage(name: s.image).padding(12)
+                        .frame(width: 124, height: 124)
+                        .background(.white, in: .circle)
+                        .shadow(color: .black.opacity(0.2), radius: 12, y: 6)
+                }
             }
             .foregroundStyle(.white)
             .padding(20)
