@@ -344,6 +344,17 @@
         }
       }
     },
+    "A little more home.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کەمێک زیاتر ماڵ."
+          }
+        }
+      }
+    },
     "A little motivation on your wrist. Stay connected and make room for a healthier everyday.": {
       "extractionState": "manual",
       "localizations": {
@@ -2449,6 +2460,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "هەموو دوگمەیەک گرنگە. کیبۆردێکی یاری بچووک لەگەڵ سویچی خۆش و ڕووناکی ڕێکخراو."
+          }
+        }
+      }
+    },
+    "Make home feel better.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماڵەکەت خۆشتر بکە."
           }
         }
       }
