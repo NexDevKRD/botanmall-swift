@@ -4023,6 +4023,17 @@
         }
       }
     },
+    "Smooth shirts in fewer strokes. Strong steam and a gliding soleplate for quick mornings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کراسی ڕێک بە کەمترین جووڵە. هەڵمی بەهێز و بنکەیەکی خلیسک بۆ بەیانیانی خێرا."
+          }
+        }
+      }
+    },
     "Sold out": {
       "localizations": {
         "ckb": {
