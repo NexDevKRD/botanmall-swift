@@ -312,6 +312,7 @@ private struct PromoCarousel: View {
                     .padding(.horizontal, 14).padding(.vertical, 9)
                     .background(s.dark ? .black : .white, in: .capsule)
                 }
+                .frame(maxWidth: s.photo ? 190 : .infinity, alignment: .leading)
                 Spacer(minLength: 0)
                 BundleImage(name: s.image).padding(10)
                     .frame(width: 118, height: 118)
