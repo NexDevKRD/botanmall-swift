@@ -3594,6 +3594,17 @@
         }
       }
     },
+    "Room for the whole week’s shopping. Plenty of space, steady cooling and a clean, modern finish.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جێگا بۆ کڕینی هەموو هەفتەکە. شوێنی زۆر، فێنککردنەوەی جێگیر و شێوەیەکی پاک و مۆدێرن."
+          }
+        }
+      }
+    },
     "Room-filling sound in a beautifully compact speaker. Put your music, timers, and smart home controls within easy reach.": {
       "extractionState": "manual",
       "localizations": {
