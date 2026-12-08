@@ -21,7 +21,7 @@ Needs Xcode 26.1+ and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew i
 - Quick view: long-press any product to preview it and add to cart, save, compare or share
 - Brands page, help pages (delivery, returns, contact form, privacy, terms), installment calculator
 - Delivery city picker, saved and used at checkout
-- 32 products, 8 categories, filters, sorting, compare up to 3 products
+- 38 products (more Hisense and Fakir), 8 categories, filters, sorting, compare up to 3 products
 - Cart with coupon **BOTAN10**, free delivery progress, demo checkout, order tracking
 - Full Kurdish (Sorani) translation, plus English and some Arabic; right-to-left layout; language picker on first launch
 - Light/dark toggle on Home, or System/Light/Dark in Account › Appearance
