@@ -2383,6 +2383,17 @@
         }
       }
     },
+    "Kettles, irons and blenders from 39,000 IQD": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کتری، ئوتوو و بلێندەر لە 39,000 دینارەوە"
+          }
+        }
+      }
+    },
     "Kirkuk": {
       "extractionState": "manual",
       "localizations": {
@@ -3721,6 +3732,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "پلەی گەرمی گونجاو دابنێ و پشوو بدە. ئاسوودەیی بێدەنگ و متمانەپێکراو بۆ ژوورە دڵخوازەکەت."
+          }
+        }
+      }
+    },
+    "Shop Fakir": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کڕینی Fakir"
           }
         }
       }
