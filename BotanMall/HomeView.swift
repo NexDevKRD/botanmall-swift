@@ -321,7 +321,7 @@ private struct PromoCarousel: View {
                         .shadow(color: .black.opacity(0.2), radius: 12, y: 6)
                 }
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(s.dark ? .black : .white)
             .padding(20)
             .frame(height: 196)
             .background(LinearGradient(colors: s.colors, startPoint: .topLeading, endPoint: .bottomTrailing),
