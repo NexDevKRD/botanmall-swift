@@ -833,6 +833,17 @@
         }
       }
     },
+    "Brew a better day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕۆژێکی باشتر دروست بکە."
+          }
+        }
+      }
+    },
     "Bring a little more cinema home with a crisp picture, elegant design, and easy access to your entertainment.": {
       "extractionState": "manual",
       "localizations": {
@@ -1999,6 +2010,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "بەرهەمی باش. نرخی باشتر."
+          }
+        }
+      }
+    },
+    "Good mornings start here.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بەیانیی خۆش لێرەوە دەست پێدەکات."
           }
         }
       }
