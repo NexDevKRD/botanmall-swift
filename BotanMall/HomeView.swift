@@ -236,15 +236,26 @@ private struct PromoCarousel: View {
         let route: Route
     }
 
+    // Same campaigns as the web hero, plus the Hisense and Fakir brand shops.
     private let slides: [Slide] = [
-        Slide(kicker: "Hot deals", title: "Good finds. Even better prices.", subtitle: "Up to 26% off today",
-              cta: "See deals", image: "airfryer", colors: [.deal, Color(red: 0.55, green: 0.05, blue: 0.2)],
-              route: .catalog(Filter(sale: true), "Hot deals")),
-        Slide(kicker: "Installments", title: "A little now. A little later.", subtitle: "Split any order over 3, 6 or 12 months",
-              cta: "Try the calculator", image: "phone", colors: [.brand, .brandDeep], route: .installments),
-        Slide(kicker: "Free delivery", title: "From our mall to your door.", subtitle: "Free delivery on orders over 100,000 IQD",
-              cta: "Shop now", image: "tv-samsung", colors: [Color(red: 0.05, green: 0.55, blue: 0.4), Color(red: 0.02, green: 0.33, blue: 0.3)],
-              route: .catalog(Filter(), "Explore the store")),
+        Slide(kicker: "A little more home.", title: "Make home feel better.", subtitle: "Little upgrades. Big comfort.",
+              cta: "Discover home", image: "living-room", colors: [Color(red: 0.933, green: 0.918, blue: 0.898)],
+              dark: true, photo: true, route: .catalog(Filter(category: "appliances"), "Home appliances")),
+        Slide(kicker: "Movie nights, upgraded.", title: "Stay in. Get carried away.", subtitle: "Save up to 25% on TV & audio.",
+              cta: "Find your screen", image: "tv", colors: [Color(red: 0.027, green: 0.341, blue: 0.729), .brandDeep],
+              brand: "Hisense", route: .catalog(Filter(category: "tvs"), "TV & audio")),
+        Slide(kicker: "Hisense", title: "Bigger screens. Cooler rooms.", subtitle: "TVs, fridges and air conditioners from Hisense",
+              cta: "Shop Hisense", image: "fridge-silver", colors: [Color(red: 0, green: 0.62, blue: 0.6), Color(red: 0, green: 0.36, blue: 0.38)],
+              brand: "Hisense", route: .catalog(Filter(brands: ["Hisense"]), "Hisense")),
+        Slide(kicker: "Brew a better day.", title: "Good mornings start here.", subtitle: "Café coffee at home.",
+              cta: "Shop coffee", image: "coffee", colors: [Color(red: 0.933, green: 0.906, blue: 0.847)],
+              dark: true, route: .catalog(Filter(category: "kitchen"), "Kitchen & coffee")),
+        Slide(kicker: "Fakir", title: "Small helpers. Big difference.", subtitle: "Kettles, irons and blenders from 39,000 IQD",
+              cta: "Shop Fakir", image: "kettle", colors: [Color(red: 0.89, green: 0.1, blue: 0.14), Color(red: 0.55, green: 0.03, blue: 0.08)],
+              brand: "Fakir", route: .catalog(Filter(brands: ["Fakir"]), "Fakir")),
+        Slide(kicker: "Installments", title: "10 easy monthly installments.", subtitle: "Pay with FIB, Qi, ZainCash or cash",
+              cta: "How it works", image: "phone", colors: [.sun, Color(red: 1, green: 0.78, blue: 0)],
+              dark: true, route: .installments),
     ]
 
     var body: some View {
