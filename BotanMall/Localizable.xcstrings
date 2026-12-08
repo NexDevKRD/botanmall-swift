@@ -234,6 +234,17 @@
         }
       }
     },
+    "A bright, simple smart TV for any room. Your favorite shows and apps, ready in seconds.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تیڤییەکی زیرەکی ڕوون و سادە بۆ هەر ژوورێک. بەرنامە و ئەپە دڵخوازەکانت، لە چەند چرکەیەکدا ئامادەن."
+          }
+        }
+      }
+    },
     "A brilliant camera system, a smooth ProMotion display, and performance that keeps up with your everyday.": {
       "extractionState": "manual",
       "localizations": {
