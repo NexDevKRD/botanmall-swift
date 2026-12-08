@@ -1778,6 +1778,17 @@
         }
       }
     },
+    "Find your screen": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشەکەت بدۆزەرەوە"
+          }
+        }
+      }
+    },
     "For work that goes further. A gorgeous display, powerful performance, and a design you can take anywhere.": {
       "extractionState": "manual",
       "localizations": {
@@ -3564,6 +3575,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "زیادکردن بۆ دڵخوازەکان"
+          }
+        }
+      }
+    },
+    "Save up to 25% on TV & audio.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تا 25% لە تیڤی و دەنگ پاشەکەوت بکە."
           }
         }
       }
