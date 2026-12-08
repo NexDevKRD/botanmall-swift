@@ -384,7 +384,6 @@ private struct CategoryRail: View {
 
 private struct Deals: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(\.scenePhase) private var phase
     private let deals = [2, 5, 6, 24, 16, 28].compactMap(Catalog.product)
     @State private var current: Int?
     @State private var touching = false
@@ -437,10 +436,10 @@ private struct Deals: View {
             .scrollClipDisabled()
             .onScrollPhaseChange { _, new in touching = new != .idle }
             .task(id: touching) {
-                // Auto-rotate like the web carousel; stops while touched, in background, or with Reduce Motion.
+                // Auto-rotate like the web carousel; stops while touched or with Reduce Motion.
                 while !Task.isCancelled && !touching && !reduceMotion {
                     try? await Task.sleep(for: .seconds(3.5))
-                    guard !Task.isCancelled, !touching, phase == .active else { continue }
+                    guard !Task.isCancelled, !touching else { continue }
                     let i = deals.firstIndex { $0.id == current } ?? 0
                     withAnimation(.smooth(duration: 0.6)) { current = deals[(i + 1) % deals.count].id }
                 }
