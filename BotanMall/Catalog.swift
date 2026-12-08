@@ -172,6 +172,9 @@ nonisolated enum Catalog {
         item(34, "43″ A4 Series smart TV", "Hisense", "tvs", "tv", 329000, 399000, "Great value",
              [("Display", "43-inch Full HD"), ("Smart platform", "VIDAA"), ("Sound", "Dolby Audio"), ("Warranty", "1 year")],
              "A bright, simple smart TV for any room. Your favorite shows and apps, ready in seconds."),
+        item(35, "Inverter air conditioner · 24,000 BTU", "Hisense", "air", "cat-air", 999000, 1199000, "Energy saver",
+             [("Capacity", "24,000 BTU"), ("Compressor", "Inverter"), ("Modes", "Cooling / heating"), ("Warranty", "1 year")],
+             "Big-room comfort that sips power. Strong cooling in summer, gentle warmth in winter."),
     ]
 
     static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
