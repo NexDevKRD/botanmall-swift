@@ -15,7 +15,7 @@ Needs Xcode 26.1+ and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew i
 
 - Liquid Glass tab bar that shrinks as you scroll, a search tab, glass buttons, chips and toasts
 - Big search bar on Home; "Buy it again" on past orders
-- Home page: hero, swipeable promo banners, "pick up where you left off", deals that rotate on their own with a countdown, product finder (category + budget), picks, shop-the-setup, brands
+- Home page: hero, web-style campaign banners that scroll on their own (home, Hisense TV, Hisense, coffee, Fakir, installments), "pick up where you left off", deals that rotate on their own with a countdown, product finder (category + budget), picks, shop-the-setup, brands
 - Smart search: typos (`samsng`), synonyms (`television`), Arabic and Kurdish (`موبايل`), "did you mean", instant results
 - Search tab: recent and trending searches, shop by category, top deals; sticky sort and quick filters; grid or list
 - Quick view: long-press any product to preview it and add to cart, save, compare or share
