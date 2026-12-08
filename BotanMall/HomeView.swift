@@ -83,7 +83,7 @@ private struct Hero: View {
     @Environment(\.colorScheme) private var scheme
     @State private var shown = false
     @State private var drift = false
-    private let height: CGFloat = 560
+    private let height: CGFloat = 480
 
     var body: some View {
         ZStack(alignment: .bottom) {
