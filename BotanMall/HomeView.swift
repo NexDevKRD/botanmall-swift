@@ -10,10 +10,10 @@ struct HomeView: View {
             VStack(spacing: 32) {
                 Hero()
                 VStack(spacing: 32) {
+                    PromoCarousel()
                     SearchPill()
                     CategoryRail()
                     RecentlyViewed(title: "Pick up where you left off")
-                    PromoCarousel()
                     Deals()
                     ProductFinder()
                     Picks()
