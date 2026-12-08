@@ -793,6 +793,17 @@
         }
       }
     },
+    "Big-room comfort that sips power. Strong cooling in summer, gentle warmth in winter.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئاسوودەیی ژووری گەورە بە کەمترین کارەبا. فێنکیی بەهێز لە هاوین، گەرمیی نەرم لە زستان."
+          }
+        }
+      }
+    },
     "Bigger screens. Cooler rooms.": {
       "extractionState": "manual",
       "localizations": {
