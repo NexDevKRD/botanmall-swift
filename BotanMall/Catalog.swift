@@ -178,6 +178,9 @@ nonisolated enum Catalog {
         item(36, "Steam iron · 2,400 W", "Fakir", "appliances", "iron", 39000, 52000, "Everyday essential",
              [("Power", "2,400 W"), ("Soleplate", "Ceramic"), ("Color", "Blue"), ("Warranty", "1 year")],
              "Smooth shirts in fewer strokes. Strong steam and a gliding soleplate for quick mornings."),
+        item(37, "Bagless vacuum cleaner", "Fakir", "appliances", "vacuum", 119000, 149000, "Hot deal",
+             [("Power", "800 W"), ("Capacity", "2 liters"), ("Filter", "HEPA"), ("Warranty", "1 year")],
+             "Strong suction, no bags to buy. Empty the bin in one click and get back to your day."),
     ]
 
     static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
