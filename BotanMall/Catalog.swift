@@ -186,7 +186,7 @@ nonisolated enum Catalog {
              "Soups, smoothies and sauces in seconds. Blend, crush and mix with one easy jug."),
     ]
 
-    static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
+    static let brands = ["Hisense", "Fakir", "Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
     static let allBrands = Array(Set(products.map(\.brand))).sorted()
 
     static let payments: [Payment] = [
