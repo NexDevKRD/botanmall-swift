@@ -24,13 +24,7 @@ struct BrandsView: View {
     private func tile(_ brand: String) -> some View {
         let count = Catalog.products.count { $0.brand == brand }
         return VStack(spacing: 10) {
-            Group {
-                if Catalog.brands.contains(brand) {
-                    BundleImage(name: "brand-\(brand.lowercased())").padding(.horizontal, 18)
-                } else {
-                    Text(brand).font(.title3.weight(.heavy)).foregroundStyle(.black)
-                }
-            }
+            BrandLogo(brand: brand).padding(.horizontal, 18)
             .frame(height: 56)
             .frame(maxWidth: .infinity)
             .background(.white, in: .rect(cornerRadius: 16))
