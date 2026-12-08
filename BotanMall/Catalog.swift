@@ -181,6 +181,9 @@ nonisolated enum Catalog {
         item(37, "Bagless vacuum cleaner", "Fakir", "appliances", "vacuum", 119000, 149000, "Hot deal",
              [("Power", "800 W"), ("Capacity", "2 liters"), ("Filter", "HEPA"), ("Warranty", "1 year")],
              "Strong suction, no bags to buy. Empty the bin in one click and get back to your day."),
+        item(38, "Power blender · 1.5L", "Fakir", "kitchen", "blender", 59000, 75000, "New arrival",
+             [("Power", "1,000 W"), ("Capacity", "1.5 liters"), ("Speeds", "2 + turbo"), ("Warranty", "1 year")],
+             "Soups, smoothies and sauces in seconds. Blend, crush and mix with one easy jug."),
     ]
 
     static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
