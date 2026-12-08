@@ -4130,6 +4130,17 @@
         }
       }
     },
+    "Soups, smoothies and sauces in seconds. Blend, crush and mix with one easy jug.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شۆربا، سمووزی و سۆس لە چەند چرکەیەکدا. بە یەک جامی ئاسان تێکەڵ بکە و بهاڕە."
+          }
+        }
+      }
+    },
     "Space gray": {
       "extractionState": "manual",
       "localizations": {
