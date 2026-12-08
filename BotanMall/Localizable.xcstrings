@@ -1523,6 +1523,17 @@
         }
       }
     },
+    "Discover home": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماڵ بدۆزەرەوە"
+          }
+        }
+      }
+    },
     "Discover trusted brands for all the things you love to do.": {
       "localizations": {
         "ckb": {
@@ -2428,6 +2439,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "ڕووناکی"
+          }
+        }
+      }
+    },
+    "Little upgrades. Big comfort.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوێکردنەوەی بچووک. ئاسوودەیی گەورە."
           }
         }
       }
