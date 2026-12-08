@@ -3692,6 +3692,17 @@
         }
       }
     },
+    "Shop Hisense": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کڕینی Hisense"
+          }
+        }
+      }
+    },
     "Shop by category": {
       "extractionState": "manual",
       "localizations": {
@@ -4134,6 +4145,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "تەلەفزیۆن و دەنگ"
+          }
+        }
+      }
+    },
+    "TVs, fridges and air conditioners from Hisense": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تیڤی، سەلاجە و سپلیت لە Hisense"
           }
         }
       }
