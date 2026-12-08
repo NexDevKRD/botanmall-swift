@@ -175,6 +175,9 @@ nonisolated enum Catalog {
         item(35, "Inverter air conditioner · 24,000 BTU", "Hisense", "air", "cat-air", 999000, 1199000, "Energy saver",
              [("Capacity", "24,000 BTU"), ("Compressor", "Inverter"), ("Modes", "Cooling / heating"), ("Warranty", "1 year")],
              "Big-room comfort that sips power. Strong cooling in summer, gentle warmth in winter."),
+        item(36, "Steam iron · 2,400 W", "Fakir", "appliances", "iron", 39000, 52000, "Everyday essential",
+             [("Power", "2,400 W"), ("Soleplate", "Ceramic"), ("Color", "Blue"), ("Warranty", "1 year")],
+             "Smooth shirts in fewer strokes. Strong steam and a gliding soleplate for quick mornings."),
     ]
 
     static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
