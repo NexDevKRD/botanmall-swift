@@ -898,6 +898,17 @@
         }
       }
     },
+    "Café coffee at home.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قاوەی کافێ لە ماڵەوە."
+          }
+        }
+      }
+    },
     "Calculator only. Assumes no fees or interest. Financing is not connected; provider approval, fees and terms apply.": {
       "localizations": {
         "ckb": {
@@ -3732,6 +3743,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "بەپێی بەش بکڕە"
+          }
+        }
+      }
+    },
+    "Shop coffee": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کڕینی قاوە"
           }
         }
       }
