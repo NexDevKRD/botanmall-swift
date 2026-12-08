@@ -2633,6 +2633,17 @@
         }
       }
     },
+    "Movie nights, upgraded.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شەوانی فیلم، باشتر."
+          }
+        }
+      }
+    },
     "My cart": {
       "localizations": {
         "ckb": {
@@ -3936,6 +3947,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "دۆخ"
+          }
+        }
+      }
+    },
+    "Stay in. Get carried away.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لە ماڵەوە بمێنەوە. نوقمی بە."
           }
         }
       }
