@@ -180,6 +180,17 @@
         }
       }
     },
+    "43-inch Full HD": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "43 ئینج Full HD"
+          }
+        }
+      }
+    },
     "519 liters": {
       "extractionState": "manual",
       "localizations": {
@@ -4049,6 +4060,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "ڕیزکردن"
+          }
+        }
+      }
+    },
+    "Sound": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەنگ"
           }
         }
       }
