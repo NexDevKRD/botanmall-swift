@@ -4184,6 +4184,17 @@
         }
       }
     },
+    "Speeds": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خێرایی"
+          }
+        }
+      }
+    },
     "Split air conditioner": {
       "extractionState": "manual",
       "localizations": {
