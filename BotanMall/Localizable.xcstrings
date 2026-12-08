@@ -169,6 +169,17 @@
         }
       }
     },
+    "2 liters": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 لیتر"
+          }
+        }
+      }
+    },
     "4.1 liters": {
       "extractionState": "manual",
       "localizations": {
@@ -1822,6 +1833,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "دیارکراو"
+          }
+        }
+      }
+    },
+    "Filter": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فلتەر"
           }
         }
       }
