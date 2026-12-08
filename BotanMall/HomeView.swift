@@ -299,9 +299,9 @@ private struct PromoCarousel: View {
         NavigationLink(value: s.route) {
             HStack(alignment: .center, spacing: 8) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(s.kicker.loc).font(.caption.weight(.heavy)).textCase(.uppercase).opacity(0.8)
-                    Text(s.title.loc).font(.title3.weight(.heavy)).fixedSize(horizontal: false, vertical: true)
-                    Text(s.subtitle.loc).font(.subheadline).opacity(0.9).fixedSize(horizontal: false, vertical: true)
+                    Text(s.kicker.loc).font(.caption.weight(.heavy)).opacity(0.75)
+                    Text(s.title.loc).font(.title2.weight(.heavy)).fixedSize(horizontal: false, vertical: true)
+                    Text(s.subtitle.loc).font(.subheadline).opacity(0.85).fixedSize(horizontal: false, vertical: true)
                     Spacer(minLength: 4)
                     HStack(spacing: 4) {
                         Text(s.cta.loc)
