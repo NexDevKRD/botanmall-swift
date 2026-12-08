@@ -323,9 +323,28 @@ private struct PromoCarousel: View {
             }
             .foregroundStyle(s.dark ? .black : .white)
             .padding(20)
-            .frame(height: 196)
-            .background(LinearGradient(colors: s.colors, startPoint: .topLeading, endPoint: .bottomTrailing),
-                        in: .rect(cornerRadius: 26))
+            .frame(height: 220)
+            .background {
+                ZStack(alignment: .trailing) {
+                    LinearGradient(colors: s.colors.count > 1 ? s.colors : s.colors + s.colors,
+                                   startPoint: .topLeading, endPoint: .bottomTrailing)
+                    if s.photo {
+                        BundleImage(name: s.image, fill: true, maxPixel: 900)
+                            .frame(width: 210).clipped()
+                            .mask(LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.35)],
+                                                 startPoint: .leading, endPoint: .trailing))
+                    }
+                }
+            }
+            .overlay(alignment: .topTrailing) {
+                if let brand = s.brand {
+                    BrandLogo(brand: brand).frame(width: 74, height: 18)
+                        .padding(.horizontal, 10).padding(.vertical, 6)
+                        .background(.white, in: .capsule)
+                        .padding(14)
+                }
+            }
+            .clipShape(.rect(cornerRadius: 26))
         }
         .buttonStyle(.plain)
     }
