@@ -180,6 +180,17 @@
         }
       }
     },
+    "519 liters": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "519 لیتر"
+          }
+        }
+      }
+    },
     "7-day returns": {
       "extractionState": "manual",
       "localizations": {
@@ -4507,6 +4518,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "کۆی گشتی"
+          }
+        }
+      }
+    },
+    "Total No Frost": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بێ بەفر بە تەواوی"
           }
         }
       }
