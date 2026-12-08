@@ -147,6 +147,17 @@
         }
       }
     },
+    "1.5 liters": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1.5 لیتر"
+          }
+        }
+      }
+    },
     "1.7 liters": {
       "extractionState": "manual",
       "localizations": {
@@ -165,6 +176,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "10 قیستی مانگانەی ئاسان."
+          }
+        }
+      }
+    },
+    "2 + turbo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 + تووربۆ"
           }
         }
       }
