@@ -3,3 +3,4 @@ BotanMall.xcodeproj/
 xcuserdata/
 *.xcuserstate
 .DS_Store
+build-device/
