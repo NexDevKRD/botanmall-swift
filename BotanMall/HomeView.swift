@@ -531,7 +531,7 @@ private struct BrandRail: View {
                 HStack(spacing: 12) {
                     ForEach(Catalog.brands, id: \.self) { b in
                         NavigationLink(value: Route.catalog(Filter(brands: [b]), b)) {
-                            BundleImage(name: "brand-\(b.lowercased())").padding(14)
+                            BrandLogo(brand: b).padding(14)
                                 .frame(width: 84, height: 84)
                                 .background(.white, in: .rect(cornerRadius: 22))
                                 .overlay(RoundedRectangle(cornerRadius: 22).stroke(.black.opacity(0.06)))
