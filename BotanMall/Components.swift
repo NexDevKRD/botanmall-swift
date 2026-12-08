@@ -422,3 +422,26 @@ struct ToastView: View {
         }
     }
 }
+
+/// A brand's logo image, or a coloured wordmark for brands without one.
+struct BrandLogo: View {
+    let brand: String
+    private static let images: Set = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
+    private static let wordmarks: [String: Color] = [
+        "Hisense": Color(red: 0, green: 0.667, blue: 0.651),
+        "Fakir": Color(red: 0.89, green: 0.024, blue: 0.075),
+    ]
+
+    var body: some View {
+        if Self.images.contains(brand) {
+            BundleImage(name: "brand-\(brand.lowercased())")
+        } else {
+            Text(verbatim: brand == "Fakir" ? "FAKIR" : brand)
+                .font(.system(size: 22, weight: .heavy, design: brand == "Fakir" ? .default : .rounded))
+                .italic(brand == "Fakir")
+                .foregroundStyle(Self.wordmarks[brand] ?? .black)
+                .lineLimit(1).minimumScaleFactor(0.5)
+                .environment(\.layoutDirection, .leftToRight)
+        }
+    }
+}
