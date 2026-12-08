@@ -4257,6 +4257,17 @@
         }
       }
     },
+    "Strong suction, no bags to buy. Empty the bin in one click and get back to your day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مژینی بەهێز، بێ پێویستی بە کیسە. بە یەک کرتە بەتاڵی بکەرەوە و بگەڕێوە سەر ڕۆژەکەت."
+          }
+        }
+      }
+    },
     "Subtotal": {
       "localizations": {
         "ckb": {
