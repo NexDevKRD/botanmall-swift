@@ -749,6 +749,17 @@
         }
       }
     },
+    "Bigger screens. Cooler rooms.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشەی گەورەتر. ژووری فێنکتر."
+          }
+        }
+      }
+    },
     "Black": {
       "extractionState": "manual",
       "localizations": {
