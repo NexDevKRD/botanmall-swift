@@ -169,6 +169,9 @@ nonisolated enum Catalog {
         item(33, "Side-by-side refrigerator · 519L", "Hisense", "appliances", "fridge-silver", 699000, 849000, "Bestseller",
              [("Capacity", "519 liters"), ("Cooling", "Total No Frost"), ("Color", "Silver"), ("Warranty", "1 year")],
              "Room for the whole week’s shopping. Plenty of space, steady cooling and a clean, modern finish."),
+        item(34, "43″ A4 Series smart TV", "Hisense", "tvs", "tv", 329000, 399000, "Great value",
+             [("Display", "43-inch Full HD"), ("Smart platform", "VIDAA"), ("Sound", "Dolby Audio"), ("Warranty", "1 year")],
+             "A bright, simple smart TV for any room. Your favorite shows and apps, ready in seconds."),
     ]
 
     static let brands = ["Samsung", "Apple", "Sony", "LG", "Dyson", "Philips", "DeLonghi", "ASUS"]
