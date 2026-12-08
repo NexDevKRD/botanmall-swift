@@ -826,6 +826,17 @@
         }
       }
     },
+    "Blue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شین"
+          }
+        }
+      }
+    },
     "Blue / white": {
       "extractionState": "manual",
       "localizations": {
