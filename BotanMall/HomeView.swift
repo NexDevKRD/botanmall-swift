@@ -305,7 +305,7 @@ private struct PromoCarousel: View {
                     Spacer(minLength: 4)
                     HStack(spacing: 4) {
                         Text(s.cta.loc)
-                        Image(systemName: "chevron.forward")
+                        Image(systemName: "chevron.forward").flipsForRightToLeftLayoutDirection(true)
                     }
                     .font(.subheadline.bold())
                     .padding(.horizontal, 14).padding(.vertical, 8)
