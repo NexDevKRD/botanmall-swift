@@ -2249,6 +2249,17 @@
         }
       }
     },
+    "How it works": {
+      "extractionState": "manual",
+      "localizations": {
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چۆن کار دەکات"
+          }
+        }
+      }
+    },
     "How you’d like to pay": {
       "localizations": {
         "ckb": {
