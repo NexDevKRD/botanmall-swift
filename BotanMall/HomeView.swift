@@ -230,6 +230,9 @@ private struct PromoCarousel: View {
     private struct Slide {
         let kicker, title, subtitle, cta, image: String
         let colors: [Color]
+        var dark = false          // dark text on a light background
+        var photo = false         // image fills the card instead of sitting in a circle
+        var brand: String? = nil  // wordmark badge
         let route: Route
     }
 
