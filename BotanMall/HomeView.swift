@@ -223,7 +223,6 @@ private struct PerkTicker: View {
 /// Big swipeable banners, like the top of the big store apps. Auto-advances unless touched.
 private struct PromoCarousel: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(\.scenePhase) private var phase
     @State private var current: Int? = 0
     @State private var touching = false
 
@@ -279,7 +278,7 @@ private struct PromoCarousel: View {
             .task(id: touching) {
                 while !Task.isCancelled && !touching && !reduceMotion {
                     try? await Task.sleep(for: .seconds(4.5))
-                    guard !Task.isCancelled, !touching, phase == .active else { continue }
+                    guard !Task.isCancelled, !touching else { continue }
                     withAnimation(.smooth(duration: 0.6)) { current = ((current ?? 0) + 1) % slides.count }
                 }
             }
