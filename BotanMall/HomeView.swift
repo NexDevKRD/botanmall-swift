@@ -308,8 +308,9 @@ private struct PromoCarousel: View {
                         Image(systemName: "chevron.forward").flipsForRightToLeftLayoutDirection(true)
                     }
                     .font(.subheadline.bold())
-                    .padding(.horizontal, 14).padding(.vertical, 8)
-                    .background(.white.opacity(0.22), in: .capsule)
+                    .foregroundStyle(s.dark ? .white : .black)
+                    .padding(.horizontal, 14).padding(.vertical, 9)
+                    .background(s.dark ? .black : .white, in: .capsule)
                 }
                 Spacer(minLength: 0)
                 BundleImage(name: s.image).padding(10)
